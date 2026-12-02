@@ -1,0 +1,17 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .pic { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+    .pic img { display: block; width: 1920px; height: 1080px; object-fit: cover; }
+    .fx { position: absolute; inset: 0; overflow: hidden; }
+    .bub { position: absolute; border-radius: 50%; border: 1.6px solid rgba(255, 241, 226, 0.92); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="sec10" data-width="1920" data-height="1080">
+    <div id="p-S119" class="clip pic" data-start="0.000" data-duration="10.800" data-track-index="1" style="z-index:1"><img id="img-S119" src="assets/img/S119.jpg" alt="S119"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.to("#img-S119", { opacity: 0, duration: 0.8, ease: "none" }, 9.960);
+    window.__timelines["sec10"] = tl;
+  </script>
+</template>

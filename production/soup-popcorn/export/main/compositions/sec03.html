@@ -1,0 +1,55 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .pic { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+    .pic img { display: block; width: 1920px; height: 1080px; object-fit: cover; }
+    .fx { position: absolute; inset: 0; overflow: hidden; }
+    .bub { position: absolute; border-radius: 50%; border: 1.6px solid rgba(255, 241, 226, 0.92); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="sec03" data-width="1920" data-height="1080">
+    <div id="p-S017" class="clip pic" data-start="-0.000" data-duration="4.799" data-track-index="2" style="z-index:1"><img id="img-S017" src="assets/img/S017.jpg" alt="S017"></div>
+    <div id="p-S018" class="clip pic" data-start="4.799" data-duration="3.004" data-track-index="2" style="z-index:2"><img id="img-S018" src="assets/img/S018.jpg" alt="S018"></div>
+    <div id="p-S019" class="clip pic" data-start="7.803" data-duration="6.253" data-track-index="2" style="z-index:3"><img id="img-S019" src="assets/img/S019.jpg" alt="S019"></div>
+    <div id="p-S020" class="clip pic" data-start="14.056" data-duration="3.024" data-track-index="2" style="z-index:4"><img id="img-S020" src="assets/img/S020.jpg" alt="S020"></div>
+    <div id="fx-S020" class="clip fx" data-start="14.056" data-duration="3.024" data-track-index="3" style="z-index:54"><span id="bub0" class="bub" style="left:946px;top:565px;width:7px;height:7px"></span><span id="bub1" class="bub" style="left:954px;top:565px;width:9px;height:9px"></span><span id="bub2" class="bub" style="left:950px;top:565px;width:6px;height:6px"></span><span id="bub3" class="bub" style="left:958px;top:565px;width:8px;height:8px"></span><span id="bub4" class="bub" style="left:945px;top:565px;width:10px;height:10px"></span><span id="bub5" class="bub" style="left:954px;top:565px;width:6px;height:6px"></span><span id="bub6" class="bub" style="left:944px;top:565px;width:7px;height:7px"></span><span id="bub7" class="bub" style="left:956px;top:565px;width:9px;height:9px"></span><span id="bub8" class="bub" style="left:951px;top:565px;width:8px;height:8px"></span></div>
+    <div id="p-S021" class="clip pic" data-start="17.080" data-duration="4.364" data-track-index="2" style="z-index:5"><img id="img-S021" src="assets/img/S021.jpg" alt="S021"></div>
+    <div id="p-S022" class="clip pic" data-start="21.444" data-duration="4.432" data-track-index="2" style="z-index:6"><img id="img-S022" src="assets/img/S022.jpg" alt="S022"></div>
+    <div id="p-S023" class="clip pic" data-start="25.876" data-duration="4.621" data-track-index="2" style="z-index:7"><img id="img-S023" src="assets/img/S023.jpg" alt="S023"></div>
+    <div id="p-S024" class="clip pic" data-start="30.497" data-duration="2.815" data-track-index="2" style="z-index:8"><img id="img-S024" src="assets/img/S024.jpg" alt="S024"></div>
+    <div id="p-S025" class="clip pic" data-start="33.312" data-duration="4.518" data-track-index="2" style="z-index:9"><img id="img-S025" src="assets/img/S025.jpg" alt="S025"></div>
+    <div id="p-S027" class="clip pic" data-start="43.037" data-duration="4.385" data-track-index="2" style="z-index:11"><img id="img-S027" src="assets/img/S027.jpg" alt="S027"></div>
+    <div id="p-S028" class="clip pic" data-start="47.422" data-duration="5.942" data-track-index="2" style="z-index:12"><img id="img-S028" src="assets/img/S028.jpg" alt="S028"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#img-S017", { scale: 1 }, { scale: 1.035, duration: 4.799, ease: "none" }, -0.000);
+    tl.fromTo("#img-S017", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "none" }, -0.000);
+    tl.fromTo("#img-S018", { scale: 1 }, { scale: 1.012, duration: 3.004, ease: "none" }, 4.799);
+    tl.fromTo("#img-S019", { scale: 1.040, yPercent: 2.00 }, { scale: 1.040, yPercent: -2.00, duration: 6.253, ease: "none" }, 7.803);
+    tl.set("#bub0", { y: 0, opacity: 0 }, 0);
+    tl.to("#bub0", { keyframes: [{ opacity: 0.95, duration: 0.15 }, { y: -290, duration: 1.50, ease: "none" }, { opacity: 0, duration: 0.15 }], repeat: 2 }, 14.056);
+    tl.set("#bub1", { y: 0, opacity: 0 }, 0);
+    tl.to("#bub1", { keyframes: [{ opacity: 0.95, duration: 0.15 }, { y: -290, duration: 1.50, ease: "none" }, { opacity: 0, duration: 0.15 }], repeat: 2 }, 14.256);
+    tl.set("#bub2", { y: 0, opacity: 0 }, 0);
+    tl.to("#bub2", { keyframes: [{ opacity: 0.95, duration: 0.15 }, { y: -290, duration: 1.50, ease: "none" }, { opacity: 0, duration: 0.15 }], repeat: 2 }, 14.456);
+    tl.set("#bub3", { y: 0, opacity: 0 }, 0);
+    tl.to("#bub3", { keyframes: [{ opacity: 0.95, duration: 0.15 }, { y: -290, duration: 1.50, ease: "none" }, { opacity: 0, duration: 0.15 }], repeat: 2 }, 14.656);
+    tl.set("#bub4", { y: 0, opacity: 0 }, 0);
+    tl.to("#bub4", { keyframes: [{ opacity: 0.95, duration: 0.15 }, { y: -290, duration: 1.50, ease: "none" }, { opacity: 0, duration: 0.15 }], repeat: 2 }, 14.856);
+    tl.set("#bub5", { y: 0, opacity: 0 }, 0);
+    tl.to("#bub5", { keyframes: [{ opacity: 0.95, duration: 0.15 }, { y: -290, duration: 1.50, ease: "none" }, { opacity: 0, duration: 0.15 }], repeat: 2 }, 15.056);
+    tl.set("#bub6", { y: 0, opacity: 0 }, 0);
+    tl.to("#bub6", { keyframes: [{ opacity: 0.95, duration: 0.15 }, { y: -290, duration: 1.50, ease: "none" }, { opacity: 0, duration: 0.15 }], repeat: 2 }, 15.256);
+    tl.set("#bub7", { y: 0, opacity: 0 }, 0);
+    tl.to("#bub7", { keyframes: [{ opacity: 0.95, duration: 0.15 }, { y: -290, duration: 1.50, ease: "none" }, { opacity: 0, duration: 0.15 }], repeat: 2 }, 15.456);
+    tl.set("#bub8", { y: 0, opacity: 0 }, 0);
+    tl.to("#bub8", { keyframes: [{ opacity: 0.95, duration: 0.15 }, { y: -290, duration: 1.50, ease: "none" }, { opacity: 0, duration: 0.15 }], repeat: 2 }, 15.656);
+    tl.fromTo("#img-S021", { scale: 1 }, { scale: 1.02, duration: 4.364, ease: "none" }, 17.080);
+    tl.fromTo("#img-S022", { scale: 1 }, { scale: 1.035, duration: 4.432, ease: "none" }, 21.444);
+    tl.fromTo("#img-S023", { scale: 1 }, { scale: 1.012, duration: 4.621, ease: "none" }, 25.876);
+    tl.fromTo("#img-S025", { scale: 1 }, { scale: 1.035, duration: 4.518, ease: "none" }, 33.312);
+    tl.fromTo("#img-S027", { scale: 1 }, { scale: 1.035, duration: 4.385, ease: "none" }, 43.037);
+    tl.fromTo("#img-S028", { scale: 1 }, { scale: 1.035, duration: 5.942, ease: "none" }, 47.422);
+    window.__timelines["sec03"] = tl;
+  </script>
+</template>

@@ -1,0 +1,86 @@
+<template>
+  <style>
+    @font-face { font-family: "PB"; src: url('assets/fonts/Paperlogy-8ExtraBold.ttf'); }
+    @font-face { font-family: "PM"; src: url('assets/fonts/Paperlogy-5Medium.ttf'); }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .lay { position: absolute; inset: 0; }
+    .lay > img.bg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #ground { position: absolute; left: 330px; top: 770px; width: 1260px; height: 3px; background: #151413; opacity: 0.85; mix-blend-mode: multiply; }
+    .bar { position: absolute; transform-origin: 50% 100%; mix-blend-mode: multiply; }
+    .bar.plain { background: repeating-linear-gradient(135deg, #2a2826 0 2px, #6a6560 2px 4px); border: 2px solid #151413; }
+    .bar.auto { background: #D2452B; }
+    .bowl { position: absolute; }
+    .lab { position: absolute; width: 800px; text-align: center; font-family: "PB", sans-serif; font-size: 50px; line-height: 1;
+      color: #151413; white-space: nowrap; mix-blend-mode: multiply; }
+    .slot { position: relative; display: inline-block; width: 1.25em; height: 1em; vertical-align: top; font-variant-numeric: tabular-nums; }
+    .num { position: absolute; right: 0; top: 0; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="mg-s036" data-width="1920" data-height="1080">
+    <div id="mg-s036-lay" class="clip lay" data-start="0" data-duration="3.137" data-track-index="1"><img class="bg" src="assets/img/mg_paper.jpg" alt=""><div id="ground"></div><div id="b00" class="bar plain" style="left:400px;top:550px;width:180px;height:220px"></div><img id="b00w" class="bowl" src="assets/img/bowl_plain.png" alt="" style="left:398px;top:435px;width:185px;height:119px"><div id="b01" class="bar auto" style="left:660px;top:389px;width:180px;height:381px"></div><img id="b01w" class="bowl" src="assets/img/bowl_funnel.png" alt="" style="left:651px;top:242px;width:198px;height:151px"><div id="lab0" class="lab" style="left:220px;top:148px"><span>2005 원연구 · +</span><span class="slot"><span id="n0-0" class="num">73</span></span><span>%</span></div><div id="b10" class="bar plain" style="left:1080px;top:550px;width:180px;height:220px"></div><img id="b10w" class="bowl" src="assets/img/bowl_plain.png" alt="" style="left:1078px;top:435px;width:185px;height:119px"><div id="b11" class="bar auto" style="left:1340px;top:480px;width:180px;height:290px"></div><img id="b11w" class="bowl" src="assets/img/bowl_funnel.png" alt="" style="left:1331px;top:333px;width:198px;height:151px"><div id="lab1" class="lab" style="left:900px;top:239px"><span>2024 독립 재현 · 약 +</span><span class="slot"><span id="n1-0" class="num">0</span><span id="n1-1" class="num">2</span><span id="n1-2" class="num">3</span><span id="n1-3" class="num">5</span><span id="n1-4" class="num">6</span><span id="n1-5" class="num">8</span><span id="n1-6" class="num">9</span><span id="n1-7" class="num">11</span><span id="n1-8" class="num">12</span><span id="n1-9" class="num">13</span><span id="n1-10" class="num">14</span><span id="n1-11" class="num">16</span><span id="n1-12" class="num">17</span><span id="n1-13" class="num">18</span><span id="n1-14" class="num">19</span><span id="n1-15" class="num">20</span><span id="n1-16" class="num">21</span><span id="n1-17" class="num">22</span><span id="n1-18" class="num">23</span><span id="n1-19" class="num">24</span><span id="n1-20" class="num">25</span><span id="n1-21" class="num">26</span><span id="n1-22" class="num">27</span><span id="n1-23" class="num">28</span><span id="n1-24" class="num">29</span><span id="n1-25" class="num">30</span><span id="n1-26" class="num">31</span><span id="n1-27" class="num">32</span></span><span>%</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#n0-0", { opacity: 1 }, 0.000);
+    tl.set("#n1-0", { opacity: 1 }, 0.900);
+    tl.set("#n1-0", { opacity: 0 }, 0.933);
+    tl.set("#n1-1", { opacity: 1 }, 0.933);
+    tl.set("#n1-1", { opacity: 0 }, 0.967);
+    tl.set("#n1-2", { opacity: 1 }, 0.967);
+    tl.set("#n1-2", { opacity: 0 }, 1.000);
+    tl.set("#n1-3", { opacity: 1 }, 1.000);
+    tl.set("#n1-3", { opacity: 0 }, 1.033);
+    tl.set("#n1-4", { opacity: 1 }, 1.033);
+    tl.set("#n1-4", { opacity: 0 }, 1.067);
+    tl.set("#n1-5", { opacity: 1 }, 1.067);
+    tl.set("#n1-5", { opacity: 0 }, 1.100);
+    tl.set("#n1-6", { opacity: 1 }, 1.100);
+    tl.set("#n1-6", { opacity: 0 }, 1.133);
+    tl.set("#n1-7", { opacity: 1 }, 1.133);
+    tl.set("#n1-7", { opacity: 0 }, 1.167);
+    tl.set("#n1-8", { opacity: 1 }, 1.167);
+    tl.set("#n1-8", { opacity: 0 }, 1.200);
+    tl.set("#n1-9", { opacity: 1 }, 1.200);
+    tl.set("#n1-9", { opacity: 0 }, 1.233);
+    tl.set("#n1-10", { opacity: 1 }, 1.233);
+    tl.set("#n1-10", { opacity: 0 }, 1.267);
+    tl.set("#n1-11", { opacity: 1 }, 1.267);
+    tl.set("#n1-11", { opacity: 0 }, 1.300);
+    tl.set("#n1-12", { opacity: 1 }, 1.300);
+    tl.set("#n1-12", { opacity: 0 }, 1.333);
+    tl.set("#n1-13", { opacity: 1 }, 1.333);
+    tl.set("#n1-13", { opacity: 0 }, 1.367);
+    tl.set("#n1-14", { opacity: 1 }, 1.367);
+    tl.set("#n1-14", { opacity: 0 }, 1.400);
+    tl.set("#n1-15", { opacity: 1 }, 1.400);
+    tl.set("#n1-15", { opacity: 0 }, 1.433);
+    tl.set("#n1-16", { opacity: 1 }, 1.433);
+    tl.set("#n1-16", { opacity: 0 }, 1.467);
+    tl.set("#n1-17", { opacity: 1 }, 1.467);
+    tl.set("#n1-17", { opacity: 0 }, 1.500);
+    tl.set("#n1-18", { opacity: 1 }, 1.500);
+    tl.set("#n1-18", { opacity: 0 }, 1.567);
+    tl.set("#n1-19", { opacity: 1 }, 1.567);
+    tl.set("#n1-19", { opacity: 0 }, 1.600);
+    tl.set("#n1-20", { opacity: 1 }, 1.600);
+    tl.set("#n1-20", { opacity: 0 }, 1.633);
+    tl.set("#n1-21", { opacity: 1 }, 1.633);
+    tl.set("#n1-21", { opacity: 0 }, 1.700);
+    tl.set("#n1-22", { opacity: 1 }, 1.700);
+    tl.set("#n1-22", { opacity: 0 }, 1.733);
+    tl.set("#n1-23", { opacity: 1 }, 1.733);
+    tl.set("#n1-23", { opacity: 0 }, 1.800);
+    tl.set("#n1-24", { opacity: 1 }, 1.800);
+    tl.set("#n1-24", { opacity: 0 }, 1.867);
+    tl.set("#n1-25", { opacity: 1 }, 1.867);
+    tl.set("#n1-25", { opacity: 0 }, 1.967);
+    tl.set("#n1-26", { opacity: 1 }, 1.967);
+    tl.set("#n1-26", { opacity: 0 }, 2.100);
+    tl.set("#n1-27", { opacity: 1 }, 2.100);
+    tl.fromTo("#b10", { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "power2.out" }, 0.2);
+    tl.fromTo("#b10w", { y: 220, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power2.out" }, 0.2);
+    tl.fromTo("#b11", { scaleY: 0 }, { scaleY: 1, duration: 1.4, ease: "power2.out" }, 0.9);
+    tl.fromTo("#b11w", { y: 290, opacity: 0 }, { y: 0, opacity: 1, duration: 1.4, ease: "power2.out" }, 0.9);
+    tl.fromTo("#lab1", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "none" }, 0.9);
+    window.__timelines["mg-s036"] = tl;
+  </script>
+</template>

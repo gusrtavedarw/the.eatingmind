@@ -1,0 +1,232 @@
+<template>
+  <style>
+    @font-face { font-family: "PB"; src: url('assets/fonts/Paperlogy-8ExtraBold.ttf'); }
+    @font-face { font-family: "PM"; src: url('assets/fonts/Paperlogy-5Medium.ttf'); }
+    #root { position: absolute; inset: 0; }
+    .note { position: absolute; }
+    .note .in { width: 100%; }
+    .note .big { font-family: "PB", sans-serif; font-size: 100px; line-height: 1.1; color: var(--big); white-space: pre; overflow: hidden; padding: 0.1em 0.2em 0.12em; margin: -0.1em -0.2em -0.06em;
+      text-shadow: 0 0 14px var(--halo), 0 0 4px var(--halo); }
+    .note .small { font-family: "PM", sans-serif; font-size: 44px; line-height: 1.3; color: var(--small); white-space: pre; overflow: hidden; margin-top: 10px; padding: 0 0.2em; margin-left: -0.2em; margin-right: -0.2em;
+      text-shadow: 0 0 12px var(--halo), 0 0 3px var(--halo); }
+    .note .sy { display: inline-block; }
+    .note .ul { height: 7px; background: #D2452B; transform-origin: 0 50%; margin-top: 6px; }
+  </style>
+  <div id="root" data-composition-id="notes" data-width="1920" data-height="1080">
+    <div id="nt01" class="clip note l" data-start="1.933" data-duration="7.301" data-track-index="1" style="left:96px;top:520px;width:551px;text-align:left"><div id="nt01-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt01-b0" class="pc"><span class="sy">2</span><span class="sy">주</span><span class="sy"> </span><span class="sy">묵</span><span class="sy">은</span><span class="sy"> </span><span class="sy">팝</span><span class="sy">콘</span></span></div><div id="nt01-ul" class="ul" style="width:551px;"></div></div></div>
+    <div id="nt02" class="clip note r" data-start="22.744" data-duration="4.637" data-track-index="1" style="left:1152px;top:424px;width:643px;text-align:right"><div id="nt02-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt02-b0" class="pc"><span class="sy">큰</span><span class="sy"> </span><span class="sy">통</span></span><span id="nt02-b1" class="pc"><span class="sy"> </span><span class="sy">v</span><span class="sy">s</span><span class="sy"> </span><span class="sy">중</span><span class="sy">간</span><span class="sy"> </span><span class="sy">통</span></span></div><div id="nt02-ul" class="ul" style="width:643px;margin-left:auto;"></div></div></div>
+    <div id="nt03" class="clip note l" data-start="43.500" data-duration="7.638" data-track-index="1" style="left:96px;top:568px;width:462px;text-align:left"><div id="nt03-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt03-b0" class="pc"><span class="sy">멈</span><span class="sy">추</span><span class="sy">는</span><span class="sy"> </span><span class="sy">이</span><span class="sy">유</span></span></div><div id="nt03-ul" class="ul" style="width:462px;"></div><div class="small"><span id="nt03-s0" class="pc"><span class="sy">포</span><span class="sy">만</span><span class="sy">감</span><span class="sy">?</span></span><span id="nt03-s1" class="pc"><span class="sy"> </span><span class="sy">빈</span><span class="sy"> </span><span class="sy">그</span><span class="sy">릇</span><span class="sy">?</span></span></div></div></div>
+    <div id="nt04" class="clip note l" data-start="61.877" data-duration="6.041" data-track-index="1" style="left:96px;top:64px;width:836px;text-align:left"><div id="nt04-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt04-b0" class="pc"><span class="sy">보</span><span class="sy">이</span><span class="sy">는</span><span class="sy"> </span><span class="sy">양</span></span><span id="nt04-b1" class="pc"><span class="sy"> </span><span class="sy">→</span><span class="sy"> </span><span class="sy">먹</span><span class="sy">는</span><span class="sy"> </span><span class="sy">양</span><span class="sy">?</span></span></div><div id="nt04-ul" class="ul" style="width:836px;"></div></div></div>
+    <div id="nt05" class="clip note r" data-start="67.838" data-duration="7.283" data-track-index="1" style="left:512px;top:64px;width:1068px;text-align:right"><div id="nt05-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt05-b0" class="pc"><span class="sy">실</span><span class="sy">험</span><span class="sy"> </span><span class="sy">①</span><span class="sy"> </span><span class="sy">다</span><span class="sy">시</span><span class="sy"> </span><span class="sy">채</span><span class="sy">워</span><span class="sy">지</span><span class="sy">는</span><span class="sy"> </span><span class="sy">그</span><span class="sy">릇</span></span></div><div id="nt05-ul" class="ul" style="width:1068px;margin-left:auto;"></div><div class="small"><span id="nt05-s0" class="pc"><span class="sy">2</span><span class="sy">0</span><span class="sy">0</span><span class="sy">5</span><span class="sy"> </span><span class="sy">·</span><span class="sy"> </span><span class="sy">미</span><span class="sy">국</span><span class="sy"> </span><span class="sy">코</span><span class="sy">넬</span><span class="sy">대</span></span></div></div></div>
+    <div id="nt06" class="clip note r" data-start="83.597" data-duration="5.165" data-track-index="1" style="left:1312px;top:64px;width:484px;text-align:right"><div id="nt06-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt06-b0" class="pc"><span class="sy">식</span><span class="sy">탁</span><span class="sy"> </span><span class="sy">아</span><span class="sy">래</span><span class="sy"> </span><span class="sy">관</span></span></div><div id="nt06-ul" class="ul" style="width:484px;margin-left:auto;"></div><div class="small"><span id="nt06-s0" class="pc"><span class="sy">줄</span><span class="sy">어</span><span class="sy">든</span><span class="sy"> </span><span class="sy">만</span><span class="sy">큼</span><span class="sy"> </span><span class="sy">다</span><span class="sy">시</span><span class="sy"> </span><span class="sy">채</span><span class="sy">움</span></span></div></div></div>
+    <div id="nt07" class="clip note r" data-start="100.600" data-duration="4.548" data-track-index="1" style="left:1376px;top:136px;width:419px;text-align:right"><div id="nt07-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt07-b0" class="pc"><span class="sy">2</span><span class="sy">0</span><span class="sy">분</span><span class="sy"> </span><span class="sy">식</span><span class="sy">사</span></span></div><div id="nt07-ul" class="ul" style="width:419px;margin-left:auto;"></div></div></div>
+    <div id="nt08" class="clip note l" data-start="113.194" data-duration="7.488" data-track-index="1" style="left:448px;top:88px;width:462px;text-align:left"><div id="nt08-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt08-b0" class="pc"><span class="sy">배</span><span class="sy">부</span><span class="sy">른</span><span class="sy"> </span><span class="sy">느</span><span class="sy">낌</span></span></div><div id="nt08-ul" class="ul" style="width:462px;"></div><div class="small"><span id="nt08-s0" class="pc"><span class="sy">두</span><span class="sy"> </span><span class="sy">집</span><span class="sy">단</span><span class="sy"> </span><span class="sy">차</span><span class="sy">이</span><span class="sy"> </span><span class="sy">없</span><span class="sy">음</span></span></div></div></div>
+    <div id="nt09" class="clip note r" data-start="120.582" data-duration="4.890" data-track-index="1" style="left:1504px;top:640px;width:301px;text-align:right"><div id="nt09-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt09-b0" class="pc"><span class="sy">7</span><span class="sy">3</span><span class="sy">%</span><span class="sy">?</span></span></div><div id="nt09-ul" class="ul" style="width:301px;margin-left:auto;"></div></div></div>
+    <div id="nt10" class="clip note l" data-start="129.894" data-duration="2.669" data-track-index="1" style="left:96px;top:64px;width:914px;text-align:left"><div id="nt10-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt10-b0" class="pc"><span class="sy">코</span><span class="sy">넬</span><span class="sy">대</span><span class="sy"> </span><span class="sy">·</span><span class="sy"> </span><span class="sy">연</span><span class="sy">구</span><span class="sy"> </span><span class="sy">부</span><span class="sy">정</span><span class="sy"> </span><span class="sy">발</span><span class="sy">표</span></span></div><div id="nt10-ul" class="ul" style="width:914px;"></div></div></div>
+    <div id="nt11" class="clip note l" data-start="136.258" data-duration="5.442" data-track-index="1" style="left:96px;top:64px;width:980px;text-align:left"><div id="nt11-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt11-b0" class="pc"><span class="sy">실</span><span class="sy">험</span><span class="sy"> </span><span class="sy">②</span><span class="sy"> </span><span class="sy">미</span><span class="sy">리</span><span class="sy"> </span><span class="sy">등</span><span class="sy">록</span><span class="sy">한</span><span class="sy"> </span><span class="sy">재</span><span class="sy">현</span></span></div><div id="nt11-ul" class="ul" style="width:980px;"></div><div class="small"><span id="nt11-s0" class="pc"><span class="sy">방</span><span class="sy">법</span><span class="sy">·</span><span class="sy">분</span><span class="sy">석</span><span class="sy"> </span><span class="sy">계</span><span class="sy">획</span><span class="sy">을</span><span class="sy"> </span><span class="sy">먼</span><span class="sy">저</span><span class="sy"> </span><span class="sy">공</span><span class="sy">개</span></span></div></div></div>
+    <div id="nt12" class="clip note r" data-start="154.487" data-duration="5.226" data-track-index="1" style="left:672px;top:64px;width:581px;text-align:right"><div id="nt12-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt12-b0" class="pc"><span class="sy">7</span><span class="sy">3</span><span class="sy">%</span></span><span id="nt12-b1" class="pc"><span class="sy"> </span><span class="sy">→</span><span class="sy"> </span><span class="sy">3</span><span class="sy">2</span><span class="sy">%</span></span></div><div id="nt12-ul" class="ul" style="width:581px;margin-left:auto;"></div></div></div>
+    <div id="nt13" class="clip note r" data-start="161.796" data-duration="3.201" data-track-index="1" style="left:704px;top:64px;width:550px;text-align:right"><div id="nt13-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt13-b0" class="pc"><span class="sy">효</span><span class="sy">과</span><span class="sy">는</span><span class="sy"> </span><span class="sy">남</span><span class="sy">았</span><span class="sy">다</span></span></div><div id="nt13-ul" class="ul" style="width:550px;margin-left:auto;"></div><div class="small"><span id="nt13-s0" class="pc"><span class="sy">크</span><span class="sy">기</span><span class="sy">는</span><span class="sy"> </span><span class="sy">작</span><span class="sy">아</span><span class="sy">짐</span></span></div></div></div>
+    <div id="nt14" class="clip note r" data-start="168.597" data-duration="8.088" data-track-index="1" style="left:1024px;top:160px;width:782px;text-align:right"><div id="nt14-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt14-b0" class="pc"><span class="sy">실</span><span class="sy">험</span><span class="sy"> </span><span class="sy">③</span><span class="sy"> </span><span class="sy">영</span><span class="sy">화</span><span class="sy">관</span><span class="sy"> </span><span class="sy">팝</span><span class="sy">콘</span></span></div><div id="nt14-ul" class="ul" style="width:782px;margin-left:auto;"></div><div class="small"><span id="nt14-s0" class="pc"><span class="sy">갓</span><span class="sy"> </span><span class="sy">튀</span><span class="sy">긴</span><span class="sy"> </span><span class="sy">v</span><span class="sy">s</span><span class="sy"> </span><span class="sy">2</span><span class="sy">주</span><span class="sy"> </span><span class="sy">된</span></span></div></div></div>
+    <div id="nt15" class="clip note r" data-start="179.697" data-duration="4.237" data-track-index="1" style="left:832px;top:112px;width:969px;text-align:right"><div id="nt15-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt15-b0" class="pc"><span class="sy">눅</span><span class="sy">눅</span><span class="sy">해</span><span class="sy">도</span><span class="sy"> </span><span class="sy">큰</span><span class="sy"> </span><span class="sy">통</span></span><span id="nt15-b1" class="pc"><span class="sy"> </span><span class="sy">→</span><span class="sy"> </span><span class="sy">더</span><span class="sy"> </span><span class="sy">많</span><span class="sy">이</span></span></div><div id="nt15-ul" class="ul" style="width:969px;margin-left:auto;"></div></div></div>
+    <div id="nt16" class="clip note l" data-start="184.384" data-duration="2.323" data-track-index="1" style="left:96px;top:64px;width:701px;text-align:left"><div id="nt16-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt16-b0" class="pc"><span class="sy">※</span><span class="sy"> </span><span class="sy">이</span><span class="sy">후</span><span class="sy"> </span><span class="sy">논</span><span class="sy">문</span><span class="sy"> </span><span class="sy">정</span><span class="sy">정</span></span></div><div id="nt16-ul" class="ul" style="width:701px;"></div></div></div>
+    <div id="nt17" class="clip note l" data-start="196.794" data-duration="3.857" data-track-index="1" style="left:96px;top:568px;width:550px;text-align:left"><div id="nt17-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt17-b0" class="pc"><span class="sy">과</span><span class="sy">학</span><span class="sy">보</span><span class="sy">다</span><span class="sy"> </span><span class="sy">먼</span><span class="sy">저</span></span></div><div id="nt17-ul" class="ul" style="width:550px;"></div><div class="small"><span id="nt17-s0" class="pc"><span class="sy">마</span><span class="sy">케</span><span class="sy">팅</span></span></div></div></div>
+    <div id="nt18" class="clip note l" data-start="210.142" data-duration="13.518" data-track-index="1" style="left:224px;top:280px;width:726px;text-align:left"><div id="nt18-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt18-b0" class="pc"><span class="sy">두</span><span class="sy"> </span><span class="sy">봉</span><span class="sy">지</span><span class="sy">째</span></span><span id="nt18-b1" class="pc"><span class="sy"> </span><span class="sy">=</span><span class="sy"> </span><span class="sy">욕</span><span class="sy">심</span><span class="sy">?</span></span></div><div id="nt18-ul" class="ul" style="width:726px;"></div></div></div>
+    <div id="nt19" class="clip note r" data-start="230.814" data-duration="7.572" data-track-index="1" style="left:1440px;top:640px;width:374px;text-align:right"><div id="nt19-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt19-b0" class="pc"><span class="sy">점</span><span class="sy">보</span><span class="sy"> </span><span class="sy">팝</span><span class="sy">콘</span></span></div><div id="nt19-ul" class="ul" style="width:374px;margin-left:auto;"></div></div></div>
+    <div id="nt20" class="clip note r" data-start="249.176" data-duration="5.045" data-track-index="1" style="left:832px;top:640px;width:980px;text-align:right"><div id="nt20-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt20-b0" class="pc"><span class="sy">이</span><span class="sy">유</span><span class="sy"> </span><span class="sy">①</span><span class="sy"> </span><span class="sy">느</span><span class="sy">린</span><span class="sy"> </span><span class="sy">배</span><span class="sy">부</span><span class="sy">름</span><span class="sy"> </span><span class="sy">신</span><span class="sy">호</span></span></div><div id="nt20-ul" class="ul" style="width:980px;margin-left:auto;"></div></div></div>
+    <div id="nt21" class="clip note r" data-start="260.704" data-duration="3.082" data-track-index="1" style="left:1024px;top:88px;width:784px;text-align:right"><div id="nt21-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt21-b0" class="pc"><span class="sy">위</span><span class="sy"> </span><span class="sy">→</span><span class="sy"> </span><span class="sy">뇌</span></span><span id="nt21-b1" class="pc"><span class="sy"> </span><span class="sy">·</span><span class="sy"> </span><span class="sy">1</span><span class="sy">5</span><span class="sy">~</span><span class="sy">2</span><span class="sy">0</span><span class="sy">분</span></span></div><div id="nt21-ul" class="ul" style="width:784px;margin-left:auto;"></div></div></div>
+    <div id="nt22" class="clip note r" data-start="271.981" data-duration="2.933" data-track-index="1" style="left:768px;top:400px;width:1035px;text-align:right"><div id="nt22-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt22-b0" class="pc"><span class="sy">빠</span><span class="sy">른</span><span class="sy"> </span><span class="sy">신</span><span class="sy">호</span></span><span id="nt22-b1" class="pc"><span class="sy"> </span><span class="sy">=</span><span class="sy"> </span><span class="sy">비</span><span class="sy">어</span><span class="sy">가</span><span class="sy">는</span><span class="sy"> </span><span class="sy">그</span><span class="sy">릇</span></span></div><div id="nt22-ul" class="ul" style="width:1035px;margin-left:auto;"></div></div></div>
+    <div id="nt23" class="clip note l" data-start="282.706" data-duration="10.366" data-track-index="1" style="left:96px;top:64px;width:694px;text-align:left"><div id="nt23-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt23-b0" class="pc"><span class="sy">이</span><span class="sy">유</span><span class="sy"> </span><span class="sy">②</span><span class="sy"> </span><span class="sy">단</span><span class="sy">위</span><span class="sy"> </span><span class="sy">편</span><span class="sy">향</span></span></div><div id="nt23-ul" class="ul" style="width:694px;"></div><div class="small"><span id="nt23-s0" class="pc"><span class="sy">한</span><span class="sy"> </span><span class="sy">그</span><span class="sy">릇</span><span class="sy"> </span><span class="sy">=</span><span class="sy"> </span><span class="sy">한</span><span class="sy"> </span><span class="sy">번</span><span class="sy"> </span><span class="sy">먹</span><span class="sy">을</span><span class="sy"> </span><span class="sy">양</span></span></div></div></div>
+    <div id="nt24" class="clip note r" data-start="294.898" data-duration="8.528" data-track-index="1" style="left:1248px;top:568px;width:573px;text-align:right"><div id="nt24-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt24-b0" class="pc"><span class="sy">새</span><span class="sy"> </span><span class="sy">봉</span><span class="sy">지</span><span class="sy"> </span><span class="sy">=</span><span class="sy"> </span><span class="sy">시</span><span class="sy">작</span></span></div><div id="nt24-ul" class="ul" style="width:573px;margin-left:auto;"></div><div class="small"><span id="nt24-s0" class="pc"><span class="sy">남</span><span class="sy">은</span><span class="sy"> </span><span class="sy">통</span><span class="sy"> </span><span class="sy">=</span><span class="sy"> </span><span class="sy">마</span><span class="sy">무</span><span class="sy">리</span></span></div></div></div>
+    <div id="nt25" class="clip note l" data-start="308.438" data-duration="11.179" data-track-index="1" style="left:96px;top:424px;width:496px;text-align:left"><div id="nt25-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt25-b0" class="pc"><span class="sy">이</span><span class="sy">유</span><span class="sy"> </span><span class="sy">③</span><span class="sy"> </span><span class="sy">습</span><span class="sy">관</span></span></div><div id="nt25-ul" class="ul" style="width:496px;"></div></div></div>
+    <div id="nt26" class="clip note r" data-start="319.537" data-duration="12.488" data-track-index="1" style="left:448px;top:64px;width:1351px;text-align:right"><div id="nt26-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt26-b0" class="pc"><span class="sy">실</span><span class="sy">험</span><span class="sy"> </span><span class="sy">④</span><span class="sy"> </span><span class="sy">2</span><span class="sy">0</span><span class="sy">1</span><span class="sy">1</span></span><span id="nt26-b1" class="pc"><span class="sy"> </span><span class="sy">·</span><span class="sy"> </span><span class="sy">영</span><span class="sy">화</span><span class="sy">관</span></span><span id="nt26-b2" class="pc"><span class="sy"> </span><span class="sy">v</span><span class="sy">s</span><span class="sy"> </span><span class="sy">회</span><span class="sy">의</span><span class="sy">실</span></span></div><div id="nt26-ul" class="ul" style="width:1351px;margin-left:auto;"></div></div></div>
+    <div id="nt27" class="clip note l" data-start="332.105" data-duration="4.425" data-track-index="1" style="left:96px;top:592px;width:748px;text-align:left"><div id="nt27-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt27-b0" class="pc"><span class="sy">회</span><span class="sy">의</span><span class="sy">실</span><span class="sy">에</span><span class="sy">선</span><span class="sy"> </span><span class="sy">덜</span><span class="sy"> </span><span class="sy">먹</span><span class="sy">음</span></span></div><div id="nt27-ul" class="ul" style="width:748px;"></div></div></div>
+    <div id="nt28" class="clip note r" data-start="345.065" data-duration="3.602" data-track-index="1" style="left:864px;top:352px;width:947px;text-align:right"><div id="nt28-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt28-b0" class="pc"><span class="sy">식</span><span class="sy">사</span><span class="sy">의</span><span class="sy"> </span><span class="sy">마</span><span class="sy">침</span><span class="sy">표</span></span><span id="nt28-b1" class="pc"><span class="sy"> </span><span class="sy">=</span><span class="sy"> </span><span class="sy">빈</span><span class="sy"> </span><span class="sy">그</span><span class="sy">릇</span></span></div><div id="nt28-ul" class="ul" style="width:947px;margin-left:auto;"></div></div></div>
+    <div id="nt29" class="clip note l" data-start="358.539" data-duration="5.734" data-track-index="1" style="left:128px;top:208px;width:1057px;text-align:left"><div id="nt29-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt29-b0" class="pc"><span class="sy">덜</span><span class="sy">어</span><span class="sy"> </span><span class="sy">먹</span><span class="sy">기</span></span><span id="nt29-b1" class="pc"><span class="sy"> </span><span class="sy">→</span><span class="sy"> </span><span class="sy">남</span><span class="sy">은</span><span class="sy"> </span><span class="sy">양</span><span class="sy">이</span><span class="sy"> </span><span class="sy">보</span><span class="sy">임</span></span></div><div id="nt29-ul" class="ul" style="width:1057px;"></div></div></div>
+    <div id="nt30" class="clip note r" data-start="373.181" data-duration="4.714" data-track-index="1" style="left:768px;top:136px;width:1035px;text-align:right"><div id="nt30-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt30-b0" class="pc"><span class="sy">구</span><span class="sy">우</span><span class="sy">며</span><span class="sy"> </span><span class="sy">먹</span><span class="sy">기</span></span><span id="nt30-b1" class="pc"><span class="sy"> </span><span class="sy">→</span><span class="sy"> </span><span class="sy">계</span><span class="sy">속</span><span class="sy"> </span><span class="sy">채</span><span class="sy">워</span><span class="sy">짐</span></span></div><div id="nt30-ul" class="ul" style="width:1035px;margin-left:auto;"></div></div></div>
+    <div id="nt31" class="clip note r" data-start="404.523" data-duration="3.352" data-track-index="1" style="left:1088px;top:640px;width:660px;text-align:right"><div id="nt31-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt31-b0" class="pc"><span class="sy">먹</span><span class="sy">을</span><span class="sy"> </span><span class="sy">만</span><span class="sy">큼</span><span class="sy"> </span><span class="sy">접</span><span class="sy">시</span><span class="sy">에</span></span></div><div id="nt31-ul" class="ul" style="width:660px;margin-left:auto;"></div></div></div>
+    <div id="nt32" class="clip note r" data-start="471.359" data-duration="5.179" data-track-index="1" style="left:1344px;top:64px;width:462px;text-align:right"><div id="nt32-in" class="in" style="--big:#F3EBDD;--small:#F3EBDD;--halo:rgba(0,0,0,0.6)"><div class="big"><span id="nt32-b0" class="pc"><span class="sy">오</span><span class="sy">늘</span><span class="sy">의</span><span class="sy"> </span><span class="sy">관</span><span class="sy">찰</span></span></div><div id="nt32-ul" class="ul" style="width:462px;margin-left:auto;"></div></div></div>
+    <div id="nt33" class="clip note l" data-start="476.528" data-duration="8.677" data-track-index="1" style="left:96px;top:640px;width:770px;text-align:left"><div id="nt33-in" class="in" style="--big:#D2452B;--small:#151413;--halo:rgba(243,235,221,0.9)"><div class="big"><span id="nt33-b0" class="pc"><span class="sy">속</span><span class="sy">?</span></span><span id="nt33-b1" class="pc"><span class="sy"> </span><span class="sy">→</span><span class="sy"> </span><span class="sy">맛</span><span class="sy">?</span></span><span id="nt33-b2" class="pc"><span class="sy"> </span><span class="sy">→</span><span class="sy"> </span><span class="sy">그</span><span class="sy">릇</span><span class="sy">?</span></span></div><div id="nt33-ul" class="ul" style="width:770px;"></div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#nt01-in", { x: 992, y: -456, textAlign: "right", "--big": "#F3EBDD", "--small": "#F3EBDD", "--halo": "rgba(0,0,0,0.6)" }, 4.274);
+    tl.set("#nt01-ul", { marginLeft: "auto" }, 4.274);
+    tl.fromTo("#nt01-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 1.983);
+    tl.fromTo("#nt01-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 2.103);
+    tl.to("#nt01-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 8.834);
+    tl.set("#nt02-in", { x: -1056, y: -360, textAlign: "left", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 24.419);
+    tl.set("#nt02-ul", { marginLeft: "0px" }, 24.419);
+    tl.fromTo("#nt02-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 22.794);
+    tl.fromTo("#nt02-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 24.369);
+    tl.fromTo("#nt02-ul", { scaleX: 0 }, { scaleX: 0.308, duration: 0.3, ease: "power2.out" }, 22.914);
+    tl.to("#nt02-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 24.489);
+    tl.to("#nt02-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 26.981);
+    tl.set("#nt03-in", { x: 1248, y: -504, textAlign: "right", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 46.039);
+    tl.set("#nt03-ul", { marginLeft: "auto" }, 46.039);
+    tl.fromTo("#nt03-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 43.550);
+    tl.fromTo("#nt03-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 43.670);
+    tl.fromTo("#nt03-s0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 45.104);
+    tl.fromTo("#nt03-s1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 46.299);
+    tl.to("#nt03-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 50.738);
+    tl.fromTo("#nt04-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 61.927);
+    tl.fromTo("#nt04-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 64.023);
+    tl.fromTo("#nt04-ul", { scaleX: 0 }, { scaleX: 0.447, duration: 0.3, ease: "power2.out" }, 62.047);
+    tl.to("#nt04-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 64.143);
+    tl.to("#nt04-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 67.518);
+    tl.set("#nt05-in", { x: -416, y: 0, textAlign: "left", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 72.117);
+    tl.set("#nt05-ul", { marginLeft: "0px" }, 72.117);
+    tl.fromTo("#nt05-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 67.888);
+    tl.fromTo("#nt05-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 68.008);
+    tl.fromTo("#nt05-s0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 69.348);
+    tl.to("#nt05-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 74.721);
+    tl.set("#nt06-in", { x: -128, y: 480, textAlign: "right", "--big": "#F3EBDD", "--small": "#F3EBDD", "--halo": "rgba(0,0,0,0.6)" }, 84.398);
+    tl.set("#nt06-ul", { marginLeft: "auto" }, 84.398);
+    tl.fromTo("#nt06-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 83.647);
+    tl.fromTo("#nt06-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 83.767);
+    tl.fromTo("#nt06-s0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 86.438);
+    tl.to("#nt06-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 88.362);
+    tl.fromTo("#nt07-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 100.650);
+    tl.fromTo("#nt07-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 100.770);
+    tl.to("#nt07-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 104.748);
+    tl.set("#nt08-in", { x: -128, y: 360, textAlign: "left", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 114.740);
+    tl.set("#nt08-ul", { marginLeft: "0px" }, 114.740);
+    tl.fromTo("#nt08-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 113.244);
+    tl.fromTo("#nt08-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 113.364);
+    tl.fromTo("#nt08-s0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 117.676);
+    tl.to("#nt08-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 120.282);
+    tl.fromTo("#nt09-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 120.632);
+    tl.fromTo("#nt09-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 120.752);
+    tl.to("#nt09-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 125.072);
+    tl.fromTo("#nt10-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 129.944);
+    tl.fromTo("#nt10-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 130.064);
+    tl.to("#nt10-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 132.163);
+    tl.fromTo("#nt11-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 136.308);
+    tl.fromTo("#nt11-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 136.428);
+    tl.fromTo("#nt11-s0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 138.768);
+    tl.to("#nt11-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 141.300);
+    tl.set("#nt12-in", { x: -576, y: 576, textAlign: "left", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 156.725);
+    tl.set("#nt12-ul", { marginLeft: "0px" }, 156.725);
+    tl.fromTo("#nt12-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 154.537);
+    tl.fromTo("#nt12-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 155.687);
+    tl.fromTo("#nt12-ul", { scaleX: 0 }, { scaleX: 0.405, duration: 0.3, ease: "power2.out" }, 154.657);
+    tl.to("#nt12-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 155.807);
+    tl.to("#nt12-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 159.313);
+    tl.fromTo("#nt13-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 161.846);
+    tl.fromTo("#nt13-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 161.966);
+    tl.fromTo("#nt13-s0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 162.196);
+    tl.to("#nt13-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 164.597);
+    tl.set("#nt14-in", { x: 0, y: -96, textAlign: "right", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 171.297);
+    tl.set("#nt14-ul", { marginLeft: "auto" }, 171.297);
+    tl.fromTo("#nt14-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 168.647);
+    tl.fromTo("#nt14-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 168.767);
+    tl.fromTo("#nt14-s0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 171.267);
+    tl.to("#nt14-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 176.285);
+    tl.fromTo("#nt15-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 179.747);
+    tl.fromTo("#nt15-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 181.163);
+    tl.fromTo("#nt15-ul", { scaleX: 0 }, { scaleX: 0.590, duration: 0.3, ease: "power2.out" }, 179.867);
+    tl.to("#nt15-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 181.283);
+    tl.to("#nt15-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 183.534);
+    tl.fromTo("#nt16-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 184.434);
+    tl.fromTo("#nt16-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 184.554);
+    tl.to("#nt16-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 186.307);
+    tl.fromTo("#nt17-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 196.844);
+    tl.fromTo("#nt17-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 196.964);
+    tl.fromTo("#nt17-s0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 198.832);
+    tl.to("#nt17-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 200.251);
+    tl.set("#nt18-in", { x: 864, y: 24, textAlign: "right", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 213.945);
+    tl.set("#nt18-ul", { marginLeft: "auto" }, 213.945);
+    tl.set("#nt18-in", { x: 384, y: -120, textAlign: "right", "--big": "#F3EBDD", "--small": "#F3EBDD", "--halo": "rgba(0,0,0,0.6)" }, 219.039);
+    tl.set("#nt18-ul", { marginLeft: "auto" }, 219.039);
+    tl.fromTo("#nt18-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 210.192);
+    tl.fromTo("#nt18-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 220.380);
+    tl.fromTo("#nt18-ul", { scaleX: 0 }, { scaleX: 0.515, duration: 0.3, ease: "power2.out" }, 210.312);
+    tl.to("#nt18-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 220.500);
+    tl.to("#nt18-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 223.260);
+    tl.set("#nt19-in", { x: -384, y: -456, textAlign: "right", "--big": "#F3EBDD", "--small": "#F3EBDD", "--halo": "rgba(0,0,0,0.6)" }, 232.642);
+    tl.set("#nt19-ul", { marginLeft: "auto" }, 232.642);
+    tl.fromTo("#nt19-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 230.864);
+    tl.fromTo("#nt19-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 230.984);
+    tl.to("#nt19-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 237.986);
+    tl.fromTo("#nt20-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 249.226);
+    tl.fromTo("#nt20-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 249.346);
+    tl.to("#nt20-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 253.821);
+    tl.fromTo("#nt21-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 260.754);
+    tl.fromTo("#nt21-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 261.141);
+    tl.fromTo("#nt21-ul", { scaleX: 0 }, { scaleX: 0.366, duration: 0.3, ease: "power2.out" }, 260.874);
+    tl.to("#nt21-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 261.261);
+    tl.to("#nt21-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 263.386);
+    tl.fromTo("#nt22-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 272.031);
+    tl.fromTo("#nt22-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 272.420);
+    tl.fromTo("#nt22-ul", { scaleX: 0 }, { scaleX: 0.362, duration: 0.3, ease: "power2.out" }, 272.151);
+    tl.to("#nt22-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 272.540);
+    tl.to("#nt22-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 274.514);
+    tl.set("#nt23-in", { x: 0, y: 0, textAlign: "left", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 285.576);
+    tl.set("#nt23-ul", { marginLeft: "0px" }, 285.576);
+    tl.set("#nt23-in", { x: 1024, y: 0, textAlign: "right", "--big": "#F3EBDD", "--small": "#F3EBDD", "--halo": "rgba(0,0,0,0.6)" }, 289.784);
+    tl.set("#nt23-ul", { marginLeft: "auto" }, 289.784);
+    tl.fromTo("#nt23-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 282.756);
+    tl.fromTo("#nt23-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 282.876);
+    tl.fromTo("#nt23-s0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 288.257);
+    tl.to("#nt23-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 292.672);
+    tl.set("#nt24-in", { x: -288, y: -504, textAlign: "right", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 297.574);
+    tl.set("#nt24-ul", { marginLeft: "auto" }, 297.574);
+    tl.fromTo("#nt24-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 294.948);
+    tl.fromTo("#nt24-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 295.068);
+    tl.fromTo("#nt24-s0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.28, ease: "power3.out", stagger: 0.015 }, 300.178);
+    tl.to("#nt24-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 303.026);
+    tl.set("#nt25-in", { x: 1216, y: 216, textAlign: "right", "--big": "#F3EBDD", "--small": "#F3EBDD", "--halo": "rgba(0,0,0,0.6)" }, 313.667);
+    tl.set("#nt25-ul", { marginLeft: "auto" }, 313.667);
+    tl.fromTo("#nt25-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 308.488);
+    tl.fromTo("#nt25-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 308.608);
+    tl.to("#nt25-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 319.217);
+    tl.set("#nt26-in", { x: -352, y: 0, textAlign: "left", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 324.365);
+    tl.set("#nt26-ul", { marginLeft: "0px" }, 324.365);
+    tl.set("#nt26-in", { x: -256, y: 168, textAlign: "left", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 329.482);
+    tl.set("#nt26-ul", { marginLeft: "0px" }, 329.482);
+    tl.fromTo("#nt26-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 319.587);
+    tl.fromTo("#nt26-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 321.536);
+    tl.fromTo("#nt26-b2 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 331.043);
+    tl.fromTo("#nt26-ul", { scaleX: 0 }, { scaleX: 0.434, duration: 0.3, ease: "power2.out" }, 319.707);
+    tl.to("#nt26-ul", { scaleX: 0.687, duration: 0.3, ease: "power2.out" }, 321.656);
+    tl.to("#nt26-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 331.163);
+    tl.to("#nt26-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 331.625);
+    tl.fromTo("#nt27-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 332.155);
+    tl.fromTo("#nt27-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 332.275);
+    tl.to("#nt27-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 336.130);
+    tl.fromTo("#nt28-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 345.115);
+    tl.fromTo("#nt28-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 345.465);
+    tl.fromTo("#nt28-ul", { scaleX: 0 }, { scaleX: 0.581, duration: 0.3, ease: "power2.out" }, 345.235);
+    tl.to("#nt28-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 345.585);
+    tl.to("#nt28-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 348.267);
+    tl.set("#nt29-in", { x: -32, y: 408, textAlign: "left", "--big": "#F3EBDD", "--small": "#F3EBDD", "--halo": "rgba(0,0,0,0.6)" }, 359.907);
+    tl.set("#nt29-ul", { marginLeft: "0px" }, 359.907);
+    tl.fromTo("#nt29-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 358.589);
+    tl.fromTo("#nt29-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 362.095);
+    tl.fromTo("#nt29-ul", { scaleX: 0 }, { scaleX: 0.354, duration: 0.3, ease: "power2.out" }, 358.709);
+    tl.to("#nt29-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 362.215);
+    tl.to("#nt29-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 363.873);
+    tl.fromTo("#nt30-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 373.231);
+    tl.fromTo("#nt30-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 376.619);
+    tl.fromTo("#nt30-ul", { scaleX: 0 }, { scaleX: 0.447, duration: 0.3, ease: "power2.out" }, 373.351);
+    tl.to("#nt30-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 376.739);
+    tl.to("#nt30-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 377.495);
+    tl.fromTo("#nt31-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 404.573);
+    tl.fromTo("#nt31-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 404.693);
+    tl.to("#nt31-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 407.475);
+    tl.fromTo("#nt32-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 471.409);
+    tl.fromTo("#nt32-ul", { scaleX: 0 }, { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 471.529);
+    tl.to("#nt32-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 476.138);
+    tl.set("#nt33-in", { x: 0, y: 0, textAlign: "left", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 478.710);
+    tl.set("#nt33-ul", { marginLeft: "0px" }, 478.710);
+    tl.set("#nt33-in", { x: 0, y: 0, textAlign: "left", "--big": "#D2452B", "--small": "#151413", "--halo": "rgba(243,235,221,0.9)" }, 481.504);
+    tl.set("#nt33-ul", { marginLeft: "0px" }, 481.504);
+    tl.fromTo("#nt33-b0 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 476.578);
+    tl.fromTo("#nt33-b1 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 478.730);
+    tl.fromTo("#nt33-b2 .sy", { yPercent: 110 }, { yPercent: 0, duration: 0.3, ease: "power3.out", stagger: 0.025 }, 482.337);
+    tl.fromTo("#nt33-ul", { scaleX: 0 }, { scaleX: 0.199, duration: 0.3, ease: "power2.out" }, 476.698);
+    tl.to("#nt33-ul", { scaleX: 0.543, duration: 0.3, ease: "power2.out" }, 478.850);
+    tl.to("#nt33-ul", { scaleX: 1.000, duration: 0.3, ease: "power2.out" }, 482.457);
+    tl.to("#nt33-in", { opacity: 0, duration: 0.2, ease: "power1.in" }, 484.805);
+    window.__timelines["notes"] = tl;
+  </script>
+</template>

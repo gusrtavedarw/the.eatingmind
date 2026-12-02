@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <!-- 먹는마음 수프·팝콘 편 본편. build.py가 만든다: 고칠 때는 build.py를 고치고 다시 실행한다. -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+      #root { width: 100%; height: 100%; position: relative; background: #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="512.851" data-width="1920" data-height="1080">
+      <div id="h-sec01" data-composition-id="sec01" data-composition-src="compositions/sec01.html" data-start="0.000" data-duration="34.796" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:1"></div>
+      <div id="h-sec02" data-composition-id="sec02" data-composition-src="compositions/sec02.html" data-start="34.196" data-duration="33.722" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:2"></div>
+      <div id="h-sec03" data-composition-id="sec03" data-composition-src="compositions/sec03.html" data-start="67.318" data-duration="53.364" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:3"></div>
+      <div id="h-sec04" data-composition-id="sec04" data-composition-src="compositions/sec04.html" data-start="120.082" data-duration="44.915" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:4"></div>
+      <div id="h-sec05" data-composition-id="sec05" data-composition-src="compositions/sec05.html" data-start="164.997" data-duration="81.987" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:5"></div>
+      <div id="h-sec06" data-composition-id="sec06" data-composition-src="compositions/sec06.html" data-start="246.384" data-duration="102.283" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:6"></div>
+      <div id="h-sec07" data-composition-id="sec07" data-composition-src="compositions/sec07.html" data-start="348.067" data-duration="69.067" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:7"></div>
+      <div id="h-sec08" data-composition-id="sec08" data-composition-src="compositions/sec08.html" data-start="417.534" data-duration="49.271" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:8"></div>
+      <div id="h-sec09" data-composition-id="sec09" data-composition-src="compositions/sec09.html" data-start="466.205" data-duration="35.846" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:9"></div>
+      <div id="h-sec10" data-composition-id="sec10" data-composition-src="compositions/sec10.html" data-start="502.051" data-duration="10.800" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:10"></div>
+      <div id="h-mg-s026" data-composition-id="mg-s026" data-composition-src="compositions/mg-s026.html" data-start="105.148" data-duration="5.207" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:20"></div>
+      <div id="h-mg-s034" data-composition-id="mg-s034" data-composition-src="compositions/mg-s034.html" data-start="141.700" data-duration="4.828" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:20"></div>
+      <div id="h-mg-s036" data-composition-id="mg-s036" data-composition-src="compositions/mg-s036.html" data-start="151.380" data-duration="3.137" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:20"></div>
+      <div id="h-intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="51.138" data-duration="8.000" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:20"></div>
+      <div id="h-notes" data-composition-id="notes" data-composition-src="compositions/notes.html" data-start="0.000" data-duration="512.851" data-track-index="5" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:25"></div>
+      <div id="h-captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0.000" data-duration="512.851" data-track-index="4" data-track-kind="captions" data-width="1920" data-height="1080" style="z-index:30"></div>
+      <audio id="mix" class="clip" src="assets/audio/mix.wav" data-start="0" data-duration="512.851" data-media-start="0" data-volume="1" data-track-index="10"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

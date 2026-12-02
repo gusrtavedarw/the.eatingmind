@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .pic { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+    .pic img { display: block; width: 1920px; height: 1080px; object-fit: cover; }
+    .fx { position: absolute; inset: 0; overflow: hidden; }
+    .bub { position: absolute; border-radius: 50%; border: 1.6px solid rgba(255, 241, 226, 0.92); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="sec05" data-width="1920" data-height="1080">
+    <div id="p-S040" class="clip pic" data-start="0.000" data-duration="3.260" data-track-index="1" style="z-index:1"><img id="img-S040" src="assets/img/S040.jpg" alt="S040"></div>
+    <div id="p-S041" class="clip pic" data-start="3.260" data-duration="3.040" data-track-index="1" style="z-index:2"><img id="img-S041" src="assets/img/S041.jpg" alt="S041"></div>
+    <div id="p-S042" class="clip pic" data-start="6.300" data-duration="5.388" data-track-index="1" style="z-index:3"><img id="img-S042" src="assets/img/S042.jpg" alt="S042"></div>
+    <div id="p-S043" class="clip pic" data-start="11.688" data-duration="2.812" data-track-index="1" style="z-index:4"><img id="img-S043" src="assets/img/S043.jpg" alt="S043"></div>
+    <div id="p-S044" class="clip pic" data-start="14.500" data-duration="4.437" data-track-index="1" style="z-index:5"><img id="img-S044" src="assets/img/S044.jpg" alt="S044"></div>
+    <div id="p-S045" class="clip pic" data-start="18.937" data-duration="2.773" data-track-index="1" style="z-index:6"><img id="img-S045" src="assets/img/S045.jpg" alt="S045"></div>
+    <div id="p-S046" class="clip pic" data-start="21.710" data-duration="4.210" data-track-index="1" style="z-index:7"><img id="img-S046" src="assets/img/S046.jpg" alt="S046"></div>
+    <div id="p-S047" class="clip pic" data-start="25.920" data-duration="3.841" data-track-index="1" style="z-index:8"><img id="img-S047" src="assets/img/S047.jpg" alt="S047"></div>
+    <div id="p-S048" class="clip pic" data-start="29.161" data-duration="6.493" data-track-index="2" style="z-index:9"><img id="img-S048" src="assets/img/S048.jpg" alt="S048"></div>
+    <div id="p-S049" class="clip pic" data-start="35.654" data-duration="3.666" data-track-index="2" style="z-index:10"><img id="img-S049" src="assets/img/S049.jpg" alt="S049"></div>
+    <div id="p-S050" class="clip pic" data-start="39.320" data-duration="3.558" data-track-index="2" style="z-index:11"><img id="img-S050" src="assets/img/S050.jpg" alt="S050"></div>
+    <div id="p-S051" class="clip pic" data-start="42.878" data-duration="6.070" data-track-index="2" style="z-index:12"><img id="img-S051" src="assets/img/S051.jpg" alt="S051"></div>
+    <div id="p-S052" class="clip pic" data-start="48.948" data-duration="5.094" data-track-index="2" style="z-index:13"><img id="img-S052" src="assets/img/S052.jpg" alt="S052"></div>
+    <div id="p-S053" class="clip pic" data-start="54.042" data-duration="4.621" data-track-index="2" style="z-index:14"><img id="img-S053" src="assets/img/S053.jpg" alt="S053"></div>
+    <div id="p-S054" class="clip pic" data-start="58.663" data-duration="2.982" data-track-index="2" style="z-index:15"><img id="img-S054" src="assets/img/S054.jpg" alt="S054"></div>
+    <div id="p-S055" class="clip pic" data-start="61.645" data-duration="6.000" data-track-index="2" style="z-index:16"><img id="img-S055" src="assets/img/S055.jpg" alt="S055"></div>
+    <div id="p-S056" class="clip pic" data-start="67.645" data-duration="5.744" data-track-index="2" style="z-index:17"><img id="img-S056" src="assets/img/S056.jpg" alt="S056"></div>
+    <div id="p-S057" class="clip pic" data-start="73.389" data-duration="2.142" data-track-index="2" style="z-index:18"><img id="img-S057" src="assets/img/S057.jpg" alt="S057"></div>
+    <div id="p-S058" class="clip pic" data-start="75.531" data-duration="6.456" data-track-index="2" style="z-index:19"><img id="img-S058" src="assets/img/S058.jpg" alt="S058"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#img-S042", { scale: 1.040, xPercent: 2.00 }, { scale: 1.040, xPercent: -2.00, duration: 5.388, ease: "none" }, 6.300);
+    tl.fromTo("#img-S043", { scale: 1.040, xPercent: 2.00 }, { scale: 1.040, xPercent: -2.00, duration: 2.812, ease: "none" }, 11.688);
+    tl.fromTo("#img-S045", { scale: 1 }, { scale: 1.012, duration: 2.773, ease: "none" }, 18.937);
+    tl.fromTo("#img-S046", { scale: 1 }, { scale: 1.012, duration: 4.210, ease: "none" }, 21.710);
+    tl.fromTo("#img-S047", { scale: 1.040, xPercent: 2.00 }, { scale: 1.040, xPercent: -2.00, duration: 3.841, ease: "none" }, 25.920);
+    tl.fromTo("#img-S048", { scale: 1 }, { scale: 1.035, duration: 6.493, ease: "none" }, 29.161);
+    tl.fromTo("#img-S048", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "none" }, 29.161);
+    tl.fromTo("#img-S049", { scale: 1.040, xPercent: 2.00 }, { scale: 1.040, xPercent: -2.00, duration: 3.666, ease: "none" }, 35.654);
+    tl.fromTo("#img-S050", { scale: 1 }, { scale: 1.035, duration: 3.558, ease: "none" }, 39.320);
+    tl.fromTo("#img-S051", { scale: 1 }, { scale: 1.035, duration: 6.070, ease: "none" }, 42.878);
+    tl.fromTo("#img-S052", { scale: 1 }, { scale: 1.012, duration: 5.094, ease: "none" }, 48.948);
+    tl.fromTo("#img-S053", { scale: 1 }, { scale: 1.012, duration: 4.621, ease: "none" }, 54.042);
+    tl.fromTo("#img-S054", { scale: 1 }, { scale: 1.035, duration: 2.982, ease: "none" }, 58.663);
+    tl.fromTo("#img-S055", { scale: 1.040, yPercent: -2.00 }, { scale: 1.040, yPercent: 2.00, duration: 6.000, ease: "none" }, 61.645);
+    tl.fromTo("#img-S056", { scale: 1.040, xPercent: 2.00 }, { scale: 1.040, xPercent: -2.00, duration: 5.744, ease: "none" }, 67.645);
+    tl.fromTo("#img-S057", { scale: 1 }, { scale: 1.012, duration: 2.142, ease: "none" }, 73.389);
+    tl.fromTo("#img-S058", { scale: 1 }, { scale: 1.035, duration: 6.456, ease: "none" }, 75.531);
+    window.__timelines["sec05"] = tl;
+  </script>
+</template>

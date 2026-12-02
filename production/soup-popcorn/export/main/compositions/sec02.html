@@ -1,0 +1,26 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .pic { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+    .pic img { display: block; width: 1920px; height: 1080px; object-fit: cover; }
+    .fx { position: absolute; inset: 0; overflow: hidden; }
+    .bub { position: absolute; border-radius: 50%; border: 1.6px solid rgba(255, 241, 226, 0.92); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="sec02" data-width="1920" data-height="1080">
+    <div id="p-S010" class="clip pic" data-start="0.000" data-duration="5.858" data-track-index="2" style="z-index:1"><img id="img-S010" src="assets/img/S010.jpg" alt="S010"></div>
+    <div id="p-S011" class="clip pic" data-start="5.858" data-duration="5.985" data-track-index="2" style="z-index:2"><img id="img-S011" src="assets/img/S011.jpg" alt="S011"></div>
+    <div id="p-S012" class="clip pic" data-start="11.843" data-duration="5.099" data-track-index="2" style="z-index:3"><img id="img-S012" src="assets/img/S012.jpg" alt="S012"></div>
+    <div id="p-S015" class="clip pic" data-start="24.542" data-duration="3.219" data-track-index="2" style="z-index:6"><img id="img-S015" src="assets/img/S015.jpg" alt="S015"></div>
+    <div id="p-S016" class="clip pic" data-start="27.761" data-duration="5.961" data-track-index="2" style="z-index:7"><img id="img-S016" src="assets/img/S016.jpg" alt="S016"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#img-S010", { scale: 1 }, { scale: 1.035, duration: 5.858, ease: "none" }, 0.000);
+    tl.fromTo("#img-S010", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "none" }, 0.000);
+    tl.fromTo("#img-S011", { scale: 1 }, { scale: 1.012, duration: 5.985, ease: "none" }, 5.858);
+    tl.fromTo("#img-S012", { scale: 1 }, { scale: 1.012, duration: 5.099, ease: "none" }, 11.843);
+    tl.fromTo("#img-S015", { scale: 1.040, xPercent: 2.00 }, { scale: 1.040, xPercent: -2.00, duration: 3.219, ease: "none" }, 24.542);
+    tl.fromTo("#img-S016", { scale: 1 }, { scale: 1.012, duration: 5.961, ease: "none" }, 27.761);
+    window.__timelines["sec02"] = tl;
+  </script>
+</template>
