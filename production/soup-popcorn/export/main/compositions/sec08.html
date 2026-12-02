@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .pic { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; }
+    .pic img { display: block; width: 1920px; height: 1080px; object-fit: cover; }
+    .fx { position: absolute; inset: 0; overflow: hidden; }
+    .bub { position: absolute; border-radius: 50%; border: 1.6px solid rgba(255, 241, 226, 0.92); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="sec08" data-width="1920" data-height="1080">
+    <div id="p-S098" class="clip pic" data-start="0.000" data-duration="2.332" data-track-index="1" style="z-index:1"><img id="img-S098" src="assets/img/S098.jpg" alt="S098"></div>
+    <div id="p-S099" class="clip pic" data-start="2.332" data-duration="3.425" data-track-index="1" style="z-index:2"><img id="img-S099" src="assets/img/S099.jpg" alt="S099"></div>
+    <div id="p-S100" class="clip pic" data-start="5.757" data-duration="4.805" data-track-index="1" style="z-index:3"><img id="img-S100" src="assets/img/S100.jpg" alt="S100"></div>
+    <div id="p-S101" class="clip pic" data-start="10.562" data-duration="3.669" data-track-index="1" style="z-index:4"><img id="img-S101" src="assets/img/S101.jpg" alt="S101"></div>
+    <div id="p-S102" class="clip pic" data-start="14.231" data-duration="4.141" data-track-index="1" style="z-index:5"><img id="img-S102" src="assets/img/S102.jpg" alt="S102"></div>
+    <div id="p-S103" class="clip pic" data-start="18.372" data-duration="2.398" data-track-index="1" style="z-index:6"><img id="img-S103" src="assets/img/S103.jpg" alt="S103"></div>
+    <div id="p-S104" class="clip pic" data-start="20.770" data-duration="4.169" data-track-index="1" style="z-index:7"><img id="img-S104" src="assets/img/S104.jpg" alt="S104"></div>
+    <div id="p-S105" class="clip pic" data-start="24.939" data-duration="3.745" data-track-index="1" style="z-index:8"><img id="img-S105" src="assets/img/S105.jpg" alt="S105"></div>
+    <div id="p-S106" class="clip pic" data-start="28.084" data-duration="6.804" data-track-index="2" style="z-index:9"><img id="img-S106" src="assets/img/S106.jpg" alt="S106"></div>
+    <div id="p-S107" class="clip pic" data-start="34.888" data-duration="4.450" data-track-index="2" style="z-index:10"><img id="img-S107" src="assets/img/S107.jpg" alt="S107"></div>
+    <div id="p-S108" class="clip pic" data-start="39.338" data-duration="3.582" data-track-index="2" style="z-index:11"><img id="img-S108" src="assets/img/S108.jpg" alt="S108"></div>
+    <div id="p-S109" class="clip pic" data-start="42.920" data-duration="6.351" data-track-index="2" style="z-index:12"><img id="img-S109" src="assets/img/S109.jpg" alt="S109"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#img-S099", { scale: 1 }, { scale: 1.035, duration: 3.425, ease: "none" }, 2.332);
+    tl.fromTo("#img-S103", { scale: 1.05 }, { scale: 1, duration: 2.398, ease: "none" }, 18.372);
+    tl.fromTo("#img-S104", { scale: 1 }, { scale: 1.035, duration: 4.169, ease: "none" }, 20.770);
+    tl.fromTo("#img-S106", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "none" }, 28.084);
+    tl.fromTo("#img-S107", { scale: 1 }, { scale: 1.035, duration: 4.450, ease: "none" }, 34.888);
+    tl.fromTo("#img-S109", { scale: 1 }, { scale: 1.035, duration: 6.351, ease: "none" }, 42.920);
+    window.__timelines["sec08"] = tl;
+  </script>
+</template>

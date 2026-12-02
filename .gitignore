@@ -32,3 +32,23 @@ production/soup-popcorn/shotlist/gen/*.check.txt
 production/soup-popcorn/shotlist/gen/*_rej*
 # 11월 25일 대본 수정으로 쉬게 된 옛 샷 그림(로컬 보관만)
 production/soup-popcorn/shotlist/gen/_retired_1124/
+# 본편 조립(HyperFrames): 그림·음성·음원·글꼴 자산과 렌더 결과는 올리지 않는다. build.py와 만든 장면 파일만 올림
+production/soup-popcorn/export/main/assets/
+production/soup-popcorn/export/main/renders/
+production/soup-popcorn/export/main/snapshots/
+production/soup-popcorn/export/main/node_modules/
+production/soup-popcorn/export/main/.hyperframes/
+production/soup-popcorn/export/main/.thumbnails/
+production/soup-popcorn/export/main/.waveform-cache/
+# 조립용 파이썬 환경(numpy·scipy·librosa·pillow, 2026-12-02 VoiceStudio 폴더가 사라져 새로 만듦)
+.venv/
+# 첫 인사 모션그래픽(HyperFrames): 그림·소리·글꼴 자산과 렌더 결과는 올리지 않는다. make_intro.py와 만든 장면 파일만 올림
+production/brand/intro/assets/
+production/brand/intro/renders/
+production/brand/intro/snapshots/
+production/brand/intro/node_modules/
+production/brand/intro/.hyperframes/
+production/brand/intro/.thumbnails/
+production/brand/intro/.waveform-cache/
+# 파이썬 캐시(컴퓨터 경로가 들어 있음)
+__pycache__/

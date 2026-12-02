@@ -1,0 +1,19 @@
+{
+  "_": "첫 인사 모션그래픽(production/brand/intro)에 이 편에서 넣을 그림·목소리·소리. 그림은 편 폴더 기준 경로, hint는 그림 안에서 대상을 찾을 범위(가로·세로 비율 x0,y0,x1,y1).",
+  "images": {
+    "plate":   {"src": "shotlist/gen/S081_paper.png", "hint": [0, 0, 1, 1]},
+    "bowl":    {"src": "shotlist/gen/S029_paper.png", "hint": [0, 0, 1, 1]},
+    "burst1":  {"src": "shotlist/gen/S068_paper.png", "hint": [0.36, 0, 1, 1]},
+    "burst2":  {"src": "shotlist/gen/S062_paper.png", "hint": [0, 0, 0.55, 1]},
+    "burst3":  {"src": "shotlist/gen/S055_paper.png", "hint": [0.49, 0, 1, 1]},
+    "burst4":  {"src": "shotlist/gen/S011_paper.png", "hint": [0, 0, 1, 1]},
+    "pair_a":  {"src": "shotlist/gen/S060_paper.png", "hint": [0, 0, 1, 1]},
+    "pair_b":  {"src": "shotlist/gen/S061_paper.png", "hint": [0.55, 0, 1, 1]},
+    "care":    {"src": "shotlist/gen/S119_paper.png", "hint": [0, 0, 1, 1]}
+  },
+  "voice": {
+    "line1": "recording/out/elevenlabs/shots/S013.wav",
+    "line2": "recording/out/elevenlabs/shots/S014.wav"
+  },
+  "sound": {"music": "music_gEIyJXiO", "drop": "drop_3", "whoosh": "whoosh_3", "tick": "tick_3", "zoom": "zoom_4"}
+}
