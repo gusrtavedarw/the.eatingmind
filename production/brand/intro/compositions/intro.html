@@ -1,0 +1,131 @@
+<template>
+  <style>
+    @font-face { font-family: "PB"; src: url('assets/intro/Paperlogy-8ExtraBold.ttf'); }
+    @font-face { font-family: "PM"; src: url('assets/intro/Paperlogy-5Medium.ttf'); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #FFFFFF; }
+    #in-all, #stage, #end { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .im { position: absolute; opacity: 0; mix-blend-mode: multiply; }
+    #ring-tilt, #ring-spin { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-style: preserve-3d; }
+    #stage { perspective: 1400px; }
+    .ri { position: absolute; opacity: 0; }
+    .word.free .mask { overflow: visible; }
+    svg.lines { position: absolute; left: 0; top: 0; }
+    .word { position: absolute; opacity: 0; line-height: 1; white-space: pre; }
+    .word .mask { overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+    .word .sy { display: inline-block; }
+    #dot { position: absolute; left: -22px; top: -22px; width: 44px; height: 44px; border-radius: 50%; background: #D2452B; }
+    #dot2 { position: absolute; border-radius: 50%; background: #D2452B; opacity: 0; }
+    #fill { position: absolute; width: 100px; height: 100px; border-radius: 50%; background: #D2452B; opacity: 0; }
+    #burst { position: absolute; left: -340.0px; top: -760.0px; width: 2600px; height: 2600px; border-radius: 50%; background: #FFFFFF; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+    <div id="in-all" class="clip" data-start="0" data-duration="8.0" data-track-index="1">
+      <div id="stage">
+        <img id="i-plate" class="im" src="assets/intro/plate.png" alt="" style="left:370.0px;top:221.9px;width:1180.0px"><img id="i-b4" class="im" src="assets/intro/burst4.png" alt="" style="left:460.5px;top:193.4px;width:760.0px"><img id="i-b1" class="im" src="assets/intro/burst1.png" alt="" style="left:260.0px;top:222.7px;width:420.0px"><img id="i-b2" class="im" src="assets/intro/burst2.png" alt="" style="left:1300.0px;top:139.2px;width:300.0px"><img id="i-b3" class="im" src="assets/intro/burst3.png" alt="" style="left:1210.0px;top:541.6px;width:380.0px"><img id="i-bowl" class="im" src="assets/intro/bowl.png" alt="" style="left:1111.7px;top:459.0px;width:690.0px"><div id="w1" class="word" style="left:150.0px;top:453.9px;font-size:176px;font-family:PB;color:#151413"><div class="mask"><span class="sy">먹</span><span class="sy">는</span><span class="sp"> </span><span class="sy">마</span><span class="sy">음</span><span class="sy">을</span></div></div><div id="w2" class="word" style="left:150.0px;top:453.9px;font-size:176px;font-family:PB;color:#151413"><div class="mask"><span class="sy">이</span><span class="sy">해</span><span class="sy">하</span><span class="sy">고</span></div></div><div id="w3a" class="word" style="left:150.0px;top:344.8px;font-size:176px;font-family:PB;color:#151413"><div class="mask"><span class="sy">나</span><span class="sy">를</span></div></div><div id="w3b" class="word" style="left:150.0px;top:563.1px;font-size:176px;font-family:PB;color:#151413"><div class="mask"><span class="sy">돌</span><span class="sy">보</span><span class="sy">는</span></div></div><img id="i-pa" class="im" src="assets/intro/pair_a.png" alt="" style="left:1001.7px;top:456.2px;width:330.0px"><img id="i-pb" class="im" src="assets/intro/pair_b.png" alt="" style="left:1500.0px;top:257.6px;width:380.0px"><img id="i-care" class="im" src="assets/intro/care.png" alt="" style="left:1167.8px;top:389.2px;width:640.0px"><div id="w5" class="word" style="left:696.2px;top:412.9px;font-size:260px;font-family:PB;color:#151413"><div class="mask"><span class="sy">지</span><span class="sy">식</span></div></div><div id="ring-tilt"><div id="ring-spin"><img id="r0" class="ri" src="assets/intro/plate.png" alt="" style="left:870.0px;top:124.9px;width:180px"><img id="r1" class="ri" src="assets/intro/bowl.png" alt="" style="left:1277.0px;top:292.7px;width:180px"><img id="r2" class="ri" src="assets/intro/burst1.png" alt="" style="left:1277.0px;top:655.9px;width:180px"><img id="r3" class="ri" src="assets/intro/burst2.png" alt="" style="left:870.0px;top:792.1px;width:180px"><img id="r4" class="ri" src="assets/intro/burst3.png" alt="" style="left:463.0px;top:600.9px;width:180px"><img id="r5" class="ri" src="assets/intro/care.png" alt="" style="left:463.0px;top:282.2px;width:180px"></div></div><div id="fill" style="left:1151.8px;top:572.0px"></div>
+        <svg class="lines" width="1920" height="1080" viewBox="0 0 1920 1080"><circle id="c-open" cx="960.0" cy="540.0" r="150.0" fill="none" stroke="#151413" stroke-width="2.5" stroke-dasharray="942.5" stroke-dashoffset="942.5" transform="rotate(-90 960.0 540.0)" opacity="0"/><ellipse id="ripple" cx="1450.0" cy="560.0" rx="12" ry="4" fill="none" stroke="#151413" stroke-width="2.5" opacity="0"/><path id="arc" d="M1230.0,690.0 Q1250.7,307.9 1511.4,385.8" fill="none" stroke="#151413" stroke-width="2.5" stroke-dasharray="500.4" stroke-dashoffset="500.4" opacity="0"/><circle id="c-care" cx="1450.0" cy="600.0" r="250.0" fill="none" stroke="#151413" stroke-width="2.5" stroke-dasharray="1570.8" stroke-dashoffset="1570.8" transform="rotate(-90 1450.0 600.0)" opacity="0"/></svg>
+        <div id="dot"></div>
+      </div>
+      <div id="burst"></div>
+      <div id="end">
+        <div id="w6" class="word free" style="left:674.0px;top:476.4px;font-size:130px;font-family:PB;color:#151413"><div class="mask"><span class="sy">안</span><span class="sy">녕</span><span class="sy">하</span><span class="sy">세</span><span class="sy">요</span></div></div><div id="w7" class="word free" style="left:524.1px;top:387.5px;font-size:230px;font-family:PB;color:#151413"><div class="mask"><span class="sy">먹</span><span class="sy">는</span><span class="sy">마</span><span class="sy">음</span></div></div><div id="dot2" style="width:39.1px;height:39.1px;left:-19.6px;top:-19.6px"></div><div id="w8" class="word" style="left:854.4px;top:674.7px;font-size:60px;font-family:PM;color:#151413"><div class="mask"><span class="sy">구</span><span class="sy">스</span><span class="sy">타</span><span class="sy">브</span></div></div>
+        <svg class="lines" width="1920" height="1080" viewBox="0 0 1920 1080"><circle id="c-end" cx="1376.3" cy="572.5" r="38.0" fill="none" stroke="#151413" stroke-width="2" stroke-dasharray="238.8" stroke-dashoffset="238.8" transform="rotate(-90 1376.3 572.5)" opacity="0"/></svg>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#dot", { x: 960.0, y: -60, scaleX: 0.8, scaleY: 1.25 }, { y: 540.0, duration: 0.24, ease: "power2.in" }, 0);
+    tl.to("#dot", { scaleX: 1.45, scaleY: 0.62, duration: 0.05, ease: "power1.out" }, 0.24);
+    tl.to("#dot", { scaleX: 1, scaleY: 1, duration: 0.28, ease: "back.out(3)" }, 0.29);
+    tl.set("#c-open", { opacity: 1 }, 0.320);
+    tl.to("#c-open", { strokeDashoffset: 0, duration: 0.26, ease: "power2.inOut" }, 0.320);
+    tl.set("#c-open", { opacity: 0 }, 0.420);
+    tl.set("#i-plate", { opacity: 1 }, 0.420);
+    tl.set("#i-plate", { opacity: 0 }, 0.540);
+    tl.set("#i-b4", { opacity: 1 }, 0.540);
+    tl.set("#i-b4", { opacity: 0 }, 0.660);
+    tl.set("#i-b1", { opacity: 1 }, 0.660);
+    tl.set("#i-b1", { opacity: 0 }, 0.780);
+    tl.set("#i-b2", { opacity: 1 }, 0.660);
+    tl.set("#i-b2", { opacity: 0 }, 0.780);
+    tl.set("#i-b3", { opacity: 1 }, 0.660);
+    tl.set("#i-b3", { opacity: 0 }, 0.780);
+    tl.fromTo(["#i-b1", "#i-b2", "#i-b3"], { scale: 0.86 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 0.66);
+    tl.set("#i-bowl", { transformOrigin: "338.3px 101.0px", x: -490.0, y: -20.0, scale: 1.55, opacity: 1 }, 0.78);
+    tl.to("#i-bowl", { x: 0, y: 0, scale: 1, duration: 0.24, ease: "power3.inOut" }, 0.85);
+    tl.set("#i-bowl", { opacity: 0 }, 1.620);
+    tl.to("#dot", { keyframes: [{ x: 1205.0, y: 230.0, duration: 0.12, ease: "power2.out" }, { x: 1450.0, y: 560.0, duration: 0.12, ease: "power2.in" }] }, 0.85);
+    tl.to("#dot", { scale: 0, duration: 0.08, ease: "power2.in" }, 1.09);
+    tl.set("#ripple", { opacity: 1 }, 1.09);
+    tl.to("#ripple", { attr: { rx: 190, ry: 46 }, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.09);
+    tl.set("#w1", { opacity: 1 }, 0.889);
+    tl.fromTo("#w1 .sy", { yPercent: 105 }, { yPercent: 0, duration: 0.2, ease: "power3.out", stagger: 0.045 }, 0.890);
+    tl.to("#w1 .sy", { yPercent: -105, duration: 0.1, ease: "power2.in", stagger: 0.012 }, 1.520);
+    tl.set("#w1", { opacity: 0 }, 1.640);
+    tl.set("#w2", { opacity: 1 }, 1.619);
+    tl.fromTo("#w2 .sy", { yPercent: 105 }, { yPercent: 0, duration: 0.2, ease: "power3.out", stagger: 0.045 }, 1.620);
+    tl.to("#w2 .sy", { yPercent: -105, duration: 0.1, ease: "power2.in", stagger: 0.012 }, 2.350);
+    tl.set("#w2", { opacity: 0 }, 2.470);
+    tl.set("#w3a", { opacity: 1 }, 2.449);
+    tl.fromTo("#w3a .sy", { yPercent: 105 }, { yPercent: 0, duration: 0.2, ease: "power3.out", stagger: 0.045 }, 2.450);
+    tl.to("#w3a .sy", { yPercent: -105, duration: 0.1, ease: "power2.in", stagger: 0.012 }, 3.150);
+    tl.set("#w3a", { opacity: 0 }, 3.270);
+    tl.set("#w3b", { opacity: 1 }, 2.819);
+    tl.fromTo("#w3b .sy", { yPercent: 105 }, { yPercent: 0, duration: 0.2, ease: "power3.out", stagger: 0.045 }, 2.820);
+    tl.to("#w3b .sy", { yPercent: -105, duration: 0.1, ease: "power2.in", stagger: 0.012 }, 3.150);
+    tl.set("#w3b", { opacity: 0 }, 3.270);
+    tl.set("#i-pa", { opacity: 1 }, 1.620);
+    tl.set("#i-pa", { opacity: 0 }, 2.450);
+    tl.set("#i-pb", { opacity: 1 }, 1.620);
+    tl.set("#i-pb", { opacity: 0 }, 2.450);
+    tl.fromTo(["#i-pa", "#i-pb"], { scale: 0.9 }, { scale: 1, duration: 0.2, ease: "power3.out", stagger: 0.05 }, 1.620);
+    tl.set("#arc", { opacity: 1 }, 1.660);
+    tl.to("#arc", { strokeDashoffset: 0, duration: 0.42, ease: "power2.inOut" }, 1.660);
+    tl.set("#arc", { opacity: 0 }, 2.450);
+    tl.set("#dot", { x: 1230.0, y: 690.0 }, 1.640);
+    tl.to("#dot", { scale: 1, duration: 0.12, ease: "back.out(3)" }, 1.640);
+    tl.to("#dot", { keyframes: [{ x: 1236.5, y: 618.2 }, { x: 1247.9, y: 555.6 }, { x: 1264.0, y: 502.1 }, { x: 1285.0, y: 457.9 }, { x: 1310.7, y: 422.9 }, { x: 1341.2, y: 397.1 }, { x: 1376.6, y: 380.4 }, { x: 1416.7, y: 373.0 }, { x: 1461.7, y: 374.8 }, { x: 1511.4, y: 385.8 }, { x: 1511.4, y: 385.8 }], duration: 0.42, ease: "power1.inOut" }, 1.680);
+    tl.set("#i-care", { opacity: 1 }, 2.450);
+    tl.set("#i-care", { opacity: 0 }, 3.250);
+    tl.fromTo("#i-care", { scale: 1.12 }, { scale: 1, duration: 0.3, ease: "power3.out" }, 2.450);
+    tl.to("#dot", { x: 1450.0, y: 600.0, duration: 0.16, ease: "power3.inOut" }, 2.430);
+    tl.to("#dot", { keyframes: [{ y: 530.0, duration: 0.11, ease: "power2.out" }, { y: 600.0, duration: 0.11, ease: "power2.in" }] }, 2.820);
+    tl.set("#c-care", { opacity: 1 }, 2.510);
+    tl.to("#c-care", { strokeDashoffset: 0, duration: 0.4, ease: "power2.inOut" }, 2.510);
+    tl.set("#c-care", { opacity: 0 }, 3.250);
+    tl.set("#w5", { opacity: 1 }, 3.249);
+    tl.fromTo("#w5 .sy", { yPercent: 105 }, { yPercent: 0, duration: 0.2, ease: "power3.out", stagger: 0.06 }, 3.250);
+    tl.to("#dot", { keyframes: [{ x: 1325.9, y: 262.0, duration: 0.11, ease: "power2.out" }, { x: 1201.8, y: 622.0, duration: 0.09, ease: "power2.in" }] }, 3.250);
+    tl.to("#dot", { scaleX: 1.4, scaleY: 0.65, duration: 0.04 }, 3.450);
+    tl.to("#dot", { scaleX: 1, scaleY: 1, duration: 0.25, ease: "back.out(3)" }, 3.490);
+    tl.set(".ri", { opacity: 1 }, 3.250);
+    tl.fromTo(".ri", { scale: 0 }, { scale: 1, duration: 0.26, ease: "back.out(2)", stagger: 0.03 }, 3.250);
+    tl.to("#ring-tilt", { rotationX: 62, duration: 0.3, ease: "power2.inOut" }, 3.56);
+    tl.to(".ri", { rotationX: -62, duration: 0.3, ease: "power2.inOut" }, 3.56);
+    tl.to("#ring-spin", { rotationZ: 160, duration: 0.6, ease: "power2.in" }, 3.56);
+    tl.to(".ri", { rotationZ: -160, duration: 0.6, ease: "power2.in" }, 3.56);
+    tl.to("#stage", { scale: 2.6, transformOrigin: "1201.8px 622.0px", duration: 0.3, ease: "power3.in" }, 3.96);
+    tl.set("#fill", { opacity: 1, scale: 0.44 }, 3.98);
+    tl.to("#fill", { scale: 60, duration: 0.28, ease: "power3.in" }, 3.98);
+    tl.set("#burst", { opacity: 1 }, 4.26);
+    tl.fromTo("#burst", { scale: 0 }, { scale: 1, duration: 0.16, ease: "power2.out" }, 4.26);
+    tl.set("#stage", { opacity: 0 }, 4.42);
+    tl.set("#w6", { opacity: 1 }, 4.449);
+    tl.fromTo("#w6 .sy", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.24, ease: "back.out(2.4)", stagger: 0.05 }, 4.450);
+    tl.to("#w6 .sy", { scale: 0.6, opacity: 0, duration: 0.12, ease: "power2.in", stagger: 0.015 }, 5.030);
+    tl.set("#w7", { opacity: 1 }, 5.129);
+    tl.from("#w7 .sy:nth-child(1)", { x: -620, rotation: -14, duration: 0.36, ease: "expo.out" }, 5.130);
+    tl.from("#w7 .sy:nth-child(2)", { y: -520, duration: 0.36, ease: "expo.out" }, 5.190);
+    tl.from("#w7 .sy:nth-child(3)", { y: 520, duration: 0.36, ease: "expo.out" }, 5.250);
+    tl.from("#w7 .sy:nth-child(4)", { x: 620, rotation: 14, duration: 0.36, ease: "expo.out" }, 5.310);
+    tl.set("#dot2", { opacity: 1 }, 5.38);
+    tl.fromTo("#dot2", { x: 1376.3, y: -60, scaleX: 0.8, scaleY: 1.25 }, { y: 572.5, duration: 0.22, ease: "power2.in" }, 5.38);
+    tl.to("#dot2", { scaleX: 1.45, scaleY: 0.62, duration: 0.05, ease: "power1.out" }, 5.60);
+    tl.to("#dot2", { scaleX: 1, scaleY: 1, duration: 0.3, ease: "back.out(3)" }, 5.65);
+    tl.set("#w8", { opacity: 1 }, 5.909);
+    tl.fromTo("#w8 .sy", { yPercent: 105 }, { yPercent: 0, duration: 0.24, ease: "power3.out", stagger: 0.05 }, 5.910);
+    tl.set("#c-end", { opacity: 1 }, 6.350);
+    tl.to("#c-end", { strokeDashoffset: 0, duration: 0.5, ease: "power2.inOut" }, 6.350);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>
