@@ -6,21 +6,19 @@
 
 ## 현재 작업
 
-첫 영상 **수프·팝콘 편**의 11월 22일 녹음 대본과 제작 메모를 추가했습니다. 다음 작업은 낭독으로 실제 길이를 확인하고, 제목·썸네일을 확정하고, 화면 콘티를 만드는 일입니다. 디저트 배 편은 추후 제작으로 보류했습니다.
+**2편 밤 배고픔 편**을 시작합니다. 주제는 *밤에 더 배고픈 건 의지 탓일까?*이고, 0단계(기획·대본)부터 [`eating-mind-video`](skills/eating-mind-video/SKILL.md)의 여섯 단계로 만듭니다.
+
+- [2편 제작 메모](production/night-hunger/제작메모.md) · 작업 순서와 지금 알고 있는 근거(Scheer 등 2013)
+- [첫 시즌 편성과 새 주제](notes/season-order-and-new-topics.md): 편성 순서와 새 주제·근거. 2편은 예비 주제였던 C(15)로 바꿨고, 3편 이후 순서는 1편 데이터를 본 뒤 다시 정합니다.
+- [통합 페이지](index.html): 기획, 대본 구조, 국내외 채널·도서·시즌 편성(11월 8일 편성 기준)
+
+**1편 수프·팝콘 편**은 조립(약 8분 33초)까지 마쳤습니다. 큰 파일은 구글 드라이브에 보관했습니다([ARCHIVED.md](ARCHIVED.md)).
 
 > 먹기를 끝내는 판단에는, 몸의 느낌과 눈앞에 보이는 음식의 양이 함께 영향을 준다.
 
-- [11월 22일 전체 녹음 대본](production/soup-popcorn/내레이션_녹음용.txt) · 빈 과자 봉지로 시작하는 원고, 예상 낭독 약 7분 30초
-- [11월 22일 제작 메모](production/soup-popcorn/제작메모.md) · 예상 시간, 화면 지시, 연구 출처
-- 11월 9일 개정안 · [녹음 대본](production/visual-cues/v3/내레이션_녹음용.txt) · [제작 메모](production/visual-cues/v3/제작메모.md)
-- [전체 정리](production/먹는마음_전체정리_2026-11-06.md): 채널 정체성, 확정 사항, 보류 사항과 다음 작업(11월 6일 기준)
-- [확정 브리프](production/visual-cues/episode_brief.md): 현재 편의 시청자·메시지·감정 흐름·연구 검증 비중
-- [구간별 기획안](production/visual-cues/v2/기획안.md): 생활 장면 오프닝과 7단계 전개
-- [연구 메모 및 이전 기획](production/visual-cues/v1/기획안.md): 출처와 확인 한계 보존. 오프닝은 v2가 현재안
-- [통합 페이지](index.html): 최신 기획, 대본 구조, 국내외 채널·도서·시즌 편성
-- [첫 시즌 편성과 새 주제](notes/season-order-and-new-topics.md): 유튜브 추천 기준으로 정한 편성 순서, 새 주제와 근거
-
-제목 **‘마지막 한 입은 누가 정했을까?’**, 썸네일 **‘언제 다 먹었지?’**는 미확정 제안입니다. 약 7~8분 분량은 낭독 전 추정입니다.
+- [녹음 대본](production/soup-popcorn/내레이션_녹음용.txt) · [제작 메모](production/soup-popcorn/제작메모.md) · 시간, 화면 지시, 연구 출처, 단계별 기록
+- [전체 정리](production/먹는마음_전체정리_2026-11-06.md): 채널 정체성, 확정 사항, 보류 사항(11월 6일 기준)
+- [확정 브리프](production/visual-cues/episode_brief.md) · [구간별 기획안](production/visual-cues/v2/기획안.md) · [연구 메모 및 이전 기획](production/visual-cues/v1/기획안.md)
 
 ## 기본 대본 구조
 
