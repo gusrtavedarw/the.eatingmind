@@ -52,3 +52,8 @@ production/brand/intro/.thumbnails/
 production/brand/intro/.waveform-cache/
 # 파이썬 캐시(컴퓨터 경로가 들어 있음)
 __pycache__/
+# 유튜브 썸네일(업로드 준비): 그림·시안·로그·검수 결과는 올리지 않는다. make_thumb.py와 영어 문구만 올림
+production/soup-popcorn/upload/thumb/*.png
+production/soup-popcorn/upload/thumb/*.jpg
+production/soup-popcorn/upload/thumb/*.log
+production/soup-popcorn/upload/thumb/*.check.txt
