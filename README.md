@@ -6,6 +6,8 @@
 
 ## 현재 작업
 
+**12월 4일 채널 개편안**에 심리학 고양이 40편 분석의 적용 방식, 2편 밤 배고픔 브리프, 12편 편성 및 8주 제작 일정 가안을 정리했습니다. [HTML로 보기](notes/season-replan-2026-12-04.html) · [Markdown 원문](notes/season-replan-2026-12-04.md)
+
 **2편 밤 배고픔 편**을 시작합니다. 주제는 *밤에 더 배고픈 건 의지 탓일까?*이고, 0단계(기획·대본)부터 [`eating-mind-video`](skills/eating-mind-video/SKILL.md)의 여섯 단계로 만듭니다.
 
 - [2편 제작 메모](production/night-hunger/제작메모.md) · 작업 순서와 지금 알고 있는 근거(Scheer 등 2013)
