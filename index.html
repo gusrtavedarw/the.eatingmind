@@ -71,6 +71,11 @@
 .season-table table{min-width:700px}
 .season-table th:first-child,.season-table td:nth-child(4),.season-table td:last-child{white-space:nowrap}
 .season-table td:nth-child(2){width:34%;font-weight:700}
+.season-table th:last-child{white-space:nowrap}
+@media screen and (max-width:900px){
+  .season-table td:nth-child(2){min-width:200px}
+  .season-table td:nth-child(3){min-width:240px}
+}
 .candidates-table table{min-width:850px}
 .candidates-table th[scope="row"]{width:23%}
 .format-legend{margin-top:0;color:#64705f;font-size:13px}
@@ -126,7 +131,7 @@
 
 </style></head><body><header><div class="wrap"><div class="nav"><strong>먹는마음 · STUDIO NOTES</strong><nav aria-label="대시보드">
   <a href="#now">지금 상태</a>
-  <a href="#season">첫 시즌 12편</a>
+  <a href="#season">첫 시즌 18편</a>
   <a href="#books">참고 도서</a>
   <a href="#editorial">대본 구조와 편집 원칙</a>
   <a href="#research">채널 조사</a>
@@ -361,29 +366,70 @@
 
 <section id="season" aria-labelledby="season-title">
   <div class="eyebrow">02 / SEASON ONE</div>
-  <h2 id="season-title">첫 시즌 12편 편성표</h2>
-  <p class="lead">12월 5일 확정한 안 A입니다. 07편은 퇴근 뒤 간식 이야기입니다.</p>
+  <h2 id="season-title">첫 시즌 18편 편성표</h2>
+  <p class="lead">12월 5일에 확정한 안 A에 12월 7일 새 6편을 더했습니다.</p>
   <p class="table-hint" id="season-table-hint">표를 옆으로 밀면 포맷과 상태를 볼 수 있습니다.</p>
-<div class="table-scroll dashboard-table season-table" role="region" aria-label="첫 시즌 12편 편성표" tabindex="0" aria-describedby="season-table-hint">
+<div class="table-scroll dashboard-table season-table" role="region" aria-label="첫 시즌 18편 편성표" tabindex="0" aria-describedby="season-table-hint">
   <table>
-    <thead><tr><th scope="col">순서</th><th scope="col">제목</th><th scope="col">화면·아젠다</th><th scope="col">포맷</th><th scope="col">상태</th></tr></thead>
+    <thead><tr><th scope="col">순서</th><th scope="col">제목</th><th scope="col">화면·아젠다</th><th scope="col">포맷</th><th scope="col">상태</th><th scope="col">인기 순위(12/7)</th></tr></thead>
     <tbody>
-      <tr><th scope="row">01</th><td>마지막 한 입은 누가 정했을까?</td><td>눅눅한 팝콘과 수프 그릇. 배부름과 눈에 보이는 양이 마지막 한 입에 함께 영향을 줍니다.</td><td>A·B</td><td><span class="dashboard-state done">완료</span></td></tr>
-      <tr><th scope="row">02</th><td>밤에 더 배고픈 건 의지 탓일까?</td><td>밤 11시와 라면 봉지. 식사 후 얼마나 지났는지와 몸이 느끼는 시간을 살핍니다.</td><td>A</td><td><span class="dashboard-state active">진행 중</span></td></tr>
-      <tr><th scope="row">03</th><td>초가공식품, 정말 더 먹게 만들까?</td><td>같은 사람이 먹은 두 식단. 접시에 놓인 양과 실제 먹은 양을 비교합니다.</td><td>B</td><td><span class="dashboard-state pending">예정</span></td></tr>
-      <tr><th scope="row">04</th><td>쿠키 하나 먹고 ‘오늘 다 망했다’고 느끼는 이유</td><td>오후의 쿠키와 빈 저녁 일정. 한 번의 선택이 하루 전체의 평가가 되는 순간을 따라갑니다.</td><td>C</td><td><span class="dashboard-state pending">예정</span></td></tr>
-      <tr><th scope="row">05</th><td>물 마시러 냉장고를 열었는데, 왜 케이크가 먹고 싶어졌을까?</td><td>빈 컵과 케이크. 냉장고 문을 열기 전후로 먹고 싶은 마음이 어떻게 달라지는지 봅니다.</td><td>A</td><td><span class="dashboard-state pending">예정</span></td></tr>
-      <tr><th scope="row">06</th><td>혼자 먹을 때와 같이 먹을 때, 언제 더 먹을까?</td><td>두 식탁. 누구와 어떤 자리에서 먹을 때 양이 달라지는지 살핍니다.</td><td>B</td><td><span class="dashboard-state pending">예정</span></td></tr>
-      <tr><th scope="row">07</th><td>왜 간식 봉지를 열어야 하루가 끝난 것 같을까?</td><td>꺼진 업무 화면 옆 간식 봉지. 간식에 손이 가는 순간과 휴식이 시작되는 때를 따라갑니다. <a href="notes/books/sehnsucht-hunger.md">식욕 버리기 연습 ↗</a></td><td>C</td><td><span class="dashboard-state pending">예정</span></td></tr>
-      <tr><th scope="row">08</th><td>잠을 덜 잔 다음 날, 식욕에는 무슨 일이 생길까?</td><td>알람과 다음 날 식탁. 잠을 덜 잔 뒤 식욕이 어떻게 달라지는지 살핍니다.</td><td>B</td><td><span class="dashboard-state pending">예정</span></td></tr>
-      <tr><th scope="row">09</th><td>‘도파민 때문에 먹는다’는 말, 어디까지 맞을까?</td><td>맛에 익숙해져도 손이 가는 간식. 좋아하는 느낌과 먹고 싶은 마음을 따로 봅니다.</td><td>A</td><td><span class="dashboard-state pending">예정</span></td></tr>
-      <tr><th scope="row">10</th><td>먹방을 보면 대리만족일까, 더 먹고 싶어질까?</td><td>먹방 재생 전후의 빈 식탁. 배부른 느낌, 먹고 싶은 정도, 실제 먹은 양을 비교합니다.</td><td>B</td><td><span class="dashboard-state pending">예정</span></td></tr>
-      <tr><th scope="row">11</th><td>‘당 떨어졌다’는 말, 과학일까?</td><td>회의 뒤 초콜릿. 일상에서 쓰는 말과 저혈당, 혈당과 자기통제 연구를 살핍니다.</td><td>A</td><td><span class="dashboard-state pending">예정</span></td></tr>
-      <tr><th scope="row">12</th><td>살이 빠지면 시작하겠다고 미뤄둔 것들</td><td>장롱 속 수영복과 미뤄둔 약속. 몸에 대한 평가가 오늘의 선택에 어떻게 들어오는지 따라갑니다.</td><td>C</td><td><span class="dashboard-state pending">예정</span></td></tr>
+      <tr><th scope="row">01</th><td>마지막 한 입은 누가 정했을까?</td><td>눅눅한 팝콘과 수프 그릇. 배부름과 눈에 보이는 양이 마지막 한 입에 함께 영향을 줍니다.</td><td>A·B</td><td><span class="dashboard-state done">완료</span></td><td>참고</td></tr>
+      <tr><th scope="row">02</th><td>밤에 더 배고픈 건 의지 탓일까?</td><td>밤 11시와 라면 봉지. 식사 후 얼마나 지났는지와 몸이 느끼는 시간을 살핍니다.</td><td>A</td><td><span class="dashboard-state active">진행 중</span></td><td>12</td></tr>
+      <tr><th scope="row">03</th><td>초가공식품, 정말 더 먹게 만들까?</td><td>같은 사람이 먹은 두 식단. 접시에 놓인 양과 실제 먹은 양을 비교합니다.</td><td>B</td><td><span class="dashboard-state pending">예정</span></td><td>8</td></tr>
+      <tr><th scope="row">04</th><td>쿠키 하나 먹고 ‘오늘 다 망했다’고 느끼는 이유</td><td>오후의 쿠키와 빈 저녁 일정. 한 번의 선택이 하루 전체의 평가가 되는 순간을 따라갑니다.</td><td>C</td><td><span class="dashboard-state pending">예정</span></td><td>7</td></tr>
+      <tr><th scope="row">05</th><td>물 마시러 냉장고를 열었는데, 왜 케이크가 먹고 싶어졌을까?</td><td>빈 컵과 케이크. 냉장고 문을 열기 전후로 먹고 싶은 마음이 어떻게 달라지는지 봅니다.</td><td>A</td><td><span class="dashboard-state pending">예정</span></td><td>9</td></tr>
+      <tr><th scope="row">06</th><td>혼자 먹을 때와 같이 먹을 때, 언제 더 먹을까?</td><td>두 식탁. 누구와 어떤 자리에서 먹을 때 양이 달라지는지 살핍니다.</td><td>B</td><td><span class="dashboard-state pending">예정</span></td><td>13</td></tr>
+      <tr><th scope="row">07</th><td>왜 간식 봉지를 열어야 하루가 끝난 것 같을까?</td><td>꺼진 업무 화면 옆 간식 봉지. 간식에 손이 가는 순간과 휴식이 시작되는 때를 따라갑니다. <a href="notes/books/sehnsucht-hunger.md">식욕 버리기 연습 ↗</a></td><td>C</td><td><span class="dashboard-state pending">예정</span></td><td>5</td></tr>
+      <tr><th scope="row">08</th><td>잠을 덜 잔 다음 날, 식욕에는 무슨 일이 생길까?</td><td>알람과 다음 날 식탁. 잠을 덜 잔 뒤 식욕이 어떻게 달라지는지 살핍니다.</td><td>B</td><td><span class="dashboard-state pending">예정</span></td><td>14</td></tr>
+      <tr><th scope="row">09</th><td>‘도파민 때문에 먹는다’는 말, 어디까지 맞을까?</td><td>맛에 익숙해져도 손이 가는 간식. 좋아하는 느낌과 먹고 싶은 마음을 따로 봅니다.</td><td>A</td><td><span class="dashboard-state pending">예정</span></td><td>3</td></tr>
+      <tr><th scope="row">10</th><td>먹방을 보면 대리만족일까, 더 먹고 싶어질까?</td><td>먹방 재생 전후의 빈 식탁. 배부른 느낌, 먹고 싶은 정도, 실제 먹은 양을 비교합니다.</td><td>B</td><td><span class="dashboard-state pending">예정</span></td><td>10</td></tr>
+      <tr><th scope="row">11</th><td>‘당 떨어졌다’는 말, 과학일까?</td><td>회의 뒤 초콜릿. 일상에서 쓰는 말과 저혈당, 혈당과 자기통제 연구를 살핍니다.</td><td>A</td><td><span class="dashboard-state pending">예정</span></td><td>11</td></tr>
+      <tr><th scope="row">12</th><td>살이 빠지면 시작하겠다고 미뤄둔 것들</td><td>장롱 속 수영복과 미뤄둔 약속. 몸에 대한 평가가 오늘의 선택에 어떻게 들어오는지 따라갑니다.</td><td>C</td><td><span class="dashboard-state pending">예정</span></td><td>공동 16</td></tr>
+      <tr><th scope="row">13</th><td>밥을 먹어도 음식 생각은 왜 계속 날까?</td><td>점심 그릇을 치우고 업무 창을 열었는데, 손은 벌써 저녁 메뉴를 검색합니다.<br>위고비·마운자로와 푸드 노이즈</td><td>감정과 보상 · B</td><td><span class="dashboard-state">추가 · 순서 미정</span></td><td>6</td></tr>
+      <tr><th scope="row">14</th><td>목표 몸무게에 왔는데 왜 전보다 배고플까?</td><td>체중계에 기다리던 숫자가 떴습니다. 그날 점심을 먹고 돌아서자마자 서랍 속 과자가 생각납니다.<br>요요·세트포인트</td><td>통제와 완벽주의 · B</td><td><span class="dashboard-state">추가 · 순서 미정</span></td><td>2</td></tr>
+      <tr><th scope="row">15</th><td>같은 도시락, 밥을 나중에 먹으면 다를까?</td><td>같은 도시락 뚜껑을 엽니다. 한쪽 젓가락은 밥으로, 다른 쪽은 반찬으로 갑니다.<br>혈당 스파이크·먹는 순서</td><td>배고픔과 포만 · B</td><td><span class="dashboard-state">추가 · 순서 미정</span></td><td>1</td></tr>
+      <tr><th scope="row">16</th><td>매워서 물을 찾고도 왜 같은 라면을 살까?</td><td>어제는 라면 한 그릇에 물을 두 컵이나 마셨습니다. 오늘 편의점에서 손이 또 그 봉지로 갑니다.<br>매운맛·유행 음식</td><td>맛과 음식 환경 · A</td><td><span class="dashboard-state">추가 · 순서 미정</span></td><td>4</td></tr>
+      <tr><th scope="row">17</th><td>살쪘다는 말을 들은 날, 왜 더 먹게 될까?</td><td>낮에 들은 “살 좀 쪘네”가 저녁까지 남습니다. 밥을 치우고 안방에 갔다가, 다시 부엌으로 나옵니다.<br>외모 평가와 식사(체중 낙인)</td><td>몸과 자기평가 · C</td><td><span class="dashboard-state">추가 · 순서 미정</span></td><td>공동 16</td></tr>
+      <tr><th scope="row">18</th><td>배불러도 그릇을 비우는 건, 언제 배운 걸까?</td><td>배가 부른데 세 숟갈이 남았습니다. 숟가락을 다시 드는 순간 어릴 때 듣던 “남기면 안 돼”가 떠오릅니다.<br>부모가 강요한 식사 규칙·예절(남기면 안 된다)과 이후 먹는 행동·섭식 문제</td><td>통제와 완벽주의 · C</td><td><span class="dashboard-state">추가 · 순서 미정</span></td><td>15</td></tr>
     </tbody>
   </table>
 </div>
   <p class="format-legend"><b>A</b> 통념 반전 <b>B</b> 연구 중심 <b>C</b> 사례·서사</p>
+  <details class="dashboard-fold">
+    <summary>제작 우선순위 · 안 2 확정 (12/7)</summary>
+    <p>8주 일정에 잡힌 03·04는 그대로, 그 뒤는 유튜브 인기 순. 1~4편 공개 데이터를 본 뒤 다시 다듬는다.</p>
+    <p>01편 제작 완료</p>
+    <ol>
+      <li>02 · 밤에 더 배고픈 건 의지 탓일까?</li>
+      <li>03 · 초가공식품, 정말 더 먹게 만들까?</li>
+      <li>04 · 쿠키 하나 먹고 ‘오늘 다 망했다’고 느끼는 이유</li>
+      <li>15 · 같은 도시락, 밥을 나중에 먹으면 다를까?</li>
+      <li>14 · 목표 몸무게에 왔는데 왜 전보다 배고플까?</li>
+      <li>09 · ‘도파민 때문에 먹는다’는 말, 어디까지 맞을까?</li>
+      <li>16 · 매워서 물을 찾고도 왜 같은 라면을 살까?</li>
+      <li>07 · 왜 간식 봉지를 열어야 하루가 끝난 것 같을까?</li>
+      <li>13 · 밥을 먹어도 음식 생각은 왜 계속 날까?</li>
+      <li>05 · 물 마시러 냉장고를 열었는데, 왜 케이크가 먹고 싶어졌을까?</li>
+      <li>10 · 먹방을 보면 대리만족일까, 더 먹고 싶어질까?</li>
+      <li>11 · ‘당 떨어졌다’는 말, 과학일까?</li>
+      <li>06 · 혼자 먹을 때와 같이 먹을 때, 언제 더 먹을까?</li>
+      <li>08 · 잠을 덜 잔 다음 날, 식욕에는 무슨 일이 생길까?</li>
+      <li>18 · 배불러도 그릇을 비우는 건, 언제 배운 걸까?</li>
+      <li>12 · 살이 빠지면 시작하겠다고 미뤄둔 것들</li>
+      <li>17 · 살쪘다는 말을 들은 날, 왜 더 먹게 될까?</li>
+    </ol>
+    <p>고르지 않은 안 1은 02편 이후부터 유튜브 인기 순으로 제작하는 방식이었다.</p>
+  </details>
+  <details class="dashboard-fold">
+    <summary>인기 조사 방법 (12/7)</summary>
+    <ul>
+      <li>yt-dlp로 편마다 검색어 두 개의 한국어 유튜브 검색 결과를 모았다.</li>
+      <li>최근 24개월에 올라온 영상 중 해당 주제와 관련 있는 영상만 셌다.</li>
+      <li>조회수 10만 이상 영상 수 → 상위 5개 조회수 합 → 중앙값 순으로 비교했다.</li>
+      <li>비개인화 검색 표본의 누적 조회수라 검색량과 업로드 경과일에 따른 차이는 반영하지 못한다.</li>
+    </ul>
+    <p><a href="notes/season-expand-2026-12-07.md">시즌 확장 기록과 편별 집계 ↗</a></p>
+  </details>
   <details class="dashboard-fold">
     <summary>책에서 나온 예비 후보 9개</summary>
     <p class="note">소재 번호는 각 책 메모의 3절을 가리킵니다. 화면은 기획용 창작 장면입니다.</p>
