@@ -32,6 +32,16 @@ production/soup-popcorn/shotlist/gen/*.check.txt
 production/soup-popcorn/shotlist/gen/*_rej*
 # 11월 25일 대본 수정으로 쉬게 된 옛 샷 그림(로컬 보관만)
 production/soup-popcorn/shotlist/gen/_retired_1124/
+# 2편 샷 그림(3단계): 낱장 그림·로그·검수 결과와 검토용 작은 그림은 올리지 않는다
+production/night-hunger/shotlist/gen/*.png
+production/night-hunger/shotlist/gen/*.log
+production/night-hunger/shotlist/gen/*.check.txt
+production/night-hunger/shotlist/gen/*.check_old.txt
+production/night-hunger/shotlist/gen/*.check_before_recheck.txt
+production/night-hunger/shotlist/gen/*_rej*
+production/night-hunger/storyboard/review/img/
+production/night-hunger/style/ramen_ref.png
+production/night-hunger/shotlist/gen/etch/
 # 본편 조립(HyperFrames): 그림·음성·음원·글꼴 자산과 렌더 결과는 올리지 않는다. build.py와 만든 장면 파일만 올림
 production/soup-popcorn/export/main/assets/
 production/soup-popcorn/export/main/renders/
