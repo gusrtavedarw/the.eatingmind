@@ -67,3 +67,7 @@ production/soup-popcorn/upload/thumb/*.png
 production/soup-popcorn/upload/thumb/*.jpg
 production/soup-popcorn/upload/thumb/*.log
 production/soup-popcorn/upload/thumb/*.check.txt
+production/night-hunger/recording/out/
+production/night-hunger/recording/sounds/*.mp3
+production/night-hunger/recording/sounds/*.wav
+production/night-hunger/recording/sounds/*.mp4
