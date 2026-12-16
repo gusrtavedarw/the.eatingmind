@@ -54,6 +54,7 @@ production/soup-popcorn/export/main/.waveform-cache/
 .venv/
 # 첫 인사 모션그래픽(HyperFrames): 그림·소리·글꼴 자산과 렌더 결과는 올리지 않는다. make_intro.py와 만든 장면 파일만 올림
 production/brand/intro/assets/
+production/brand/intro/objects/*.png
 production/brand/intro/renders/
 production/brand/intro/snapshots/
 production/brand/intro/node_modules/
@@ -71,3 +72,25 @@ production/night-hunger/recording/out/
 production/night-hunger/recording/sounds/*.mp3
 production/night-hunger/recording/sounds/*.wav
 production/night-hunger/recording/sounds/*.mp4
+# 2편 HyperFrames 조립 자산·생성 프로젝트·렌더
+production/night-hunger/export/main/assets/
+production/night-hunger/export/main/renders/
+production/night-hunger/export/main/snapshots/
+production/night-hunger/export/main/node_modules/
+production/night-hunger/export/main/.hyperframes/
+production/night-hunger/export/main/.thumbnails/
+production/night-hunger/export/main/.waveform-cache/
+production/night-hunger/export/main/compositions/
+production/night-hunger/export/main/index.html
+production/night-hunger/export/main/timing.json
+production/night-hunger/export/night_full.mp4
+production/night-hunger/export/test/S???-S???/
+production/night-hunger/export/test/*.mp4
+production/night-hunger/export/test/work-*/
+production/night-hunger/export/test/.*.hf-transaction-*/
+production/night-hunger/export/main/icons/*.png
+# 2편 유튜브 썸네일: 그림·시안·로그·검수 결과는 올리지 않는다. make_thumb.py와 영어 문구만 올림
+production/night-hunger/upload/thumb/*.png
+production/night-hunger/upload/thumb/*.jpg
+production/night-hunger/upload/thumb/*.log
+production/night-hunger/upload/thumb/*.check.txt

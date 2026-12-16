@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """먹는마음 첫 인사 모션그래픽(8초, 연출 A '마침표 하나')을 만든다.
 
-움직임·글자·소리 자리는 고정이고, 그림 칸 9개와 목소리·고른 소리만 편마다 바꾼다.
-편마다 production/<편>/intro.json에 그림·목소리·소리를 적는다.
+그림 칸 9개는 objects/의 채널 공용 그림을 쓴다. 편별 intro.json에는 목소리·소리를 적는다.
+기존 intro.json에 images가 있으면 그 편의 그림과 hint를 그대로 쓴다.
 
   .venv/bin/python production/brand/intro/make_intro.py production/soup-popcorn/intro.json
       → 이 폴더(production/brand/intro)에 미리보기 프로젝트(index.html, 목소리까지 섞은 소리)
@@ -22,6 +22,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 FONTS = Path.home() / "Library/Fonts"
 SOUND_RAW = HERE / "assets/sound_raw"
+OBJECTS = ("plate", "bowl", "burst1", "burst2", "burst3", "burst4", "pair_a", "pair_b", "care")
 
 DUR = 8.0
 FADE_OUT = 0.4   # 끝에서 다음 장면으로 디졸브
@@ -72,6 +73,34 @@ def prep(src, hint, out):
     by0, by1 = max(0, ys.min() - pad), min(h0, ys.max() + pad)
     bx0, bx1 = max(0, xs.min() - pad), min(w0, xs.max() + pad)
     crop = wb[by0:by1, bx0:bx1]
+    return save_object(crop, out)
+
+
+def prep_object(src, out):
+    """흰 단색 바탕 그림을 여백만 잘라 쓰고, 얇은 먹선과 내부 흰 부분은 보존한다."""
+    with Image.open(src) as source:
+        image = np.asarray(source.convert("RGB"), dtype=np.float32)
+    border = np.concatenate((image[0], image[-1], image[:, 0], image[:, -1]))
+    paper = np.maximum(np.median(border, axis=0), 1.0)
+    white = np.clip(image * (255.0 / paper), 0, 255)
+    # 흰 바탕의 미세한 밝기 차는 없애고 잉크 경계의 안티앨리어싱을 남긴다.
+    white = np.clip((white - 1) * (255.0 / 250.0), 0, 255)
+    ink = white.min(axis=2) < 222
+    if not ink.any():
+        raise ValueError(f"오브제에 잉크가 없습니다: {src}")
+    ys, xs = np.where(ink)
+    h, w = ink.shape
+    pad = 28
+    crop = white[max(0, ys.min() - pad):min(h, ys.max() + pad + 1),
+                 max(0, xs.min() - pad):min(w, xs.max() + pad + 1)]
+    if src.stem == "plate":
+        # 첫 컷은 고정 너비로 접시를 놓으므로 원형이 1080px 세로 화면 안에 들게 여백을 둔다.
+        sides = max(0, (round(crop.shape[0] * 1.25) - crop.shape[1] + 1) // 2)
+        crop = np.pad(crop, ((0, 0), (sides, sides), (0, 0)), constant_values=255)
+    return save_object(crop, out)
+
+
+def save_object(crop, out):
     r, g, b = crop[..., 0], crop[..., 1], crop[..., 2]
     acc = (r > 150) & (g < 140) & (b < 120) & (r - g > 70)
     if acc.sum() > 30:
@@ -402,9 +431,15 @@ def main():
     (out / "compositions").mkdir(exist_ok=True)
     for f in (FB, FM): shutil.copy(f, adir / f.name)
     img = {}
-    for key, spec in cfg["images"].items():
-        info = prep(ep / spec["src"], spec["hint"], adir / f"{key}.png")
-        info["file"] = f"{key}.png"; img[key] = info
+    if "images" in cfg:
+        for key, spec in cfg["images"].items():
+            info = prep(ep / spec["src"], spec["hint"], adir / f"{key}.png")
+            info["file"] = f"{key}.png"; img[key] = info
+    else:
+        for key in OBJECTS:
+            filename = f"{key}.png"
+            info = prep_object(HERE / "objects" / filename, adir / filename)
+            info["file"] = filename; img[key] = info
     (out / "compositions/intro.html").write_text(build_html(img), encoding="utf-8")
     snd = cfg["sound"]
     result = {"duration": DUR, "fade_out": FADE_OUT, "voice": {"line1": V1, "line2": V2}, "images": img}
