@@ -1,0 +1,8 @@
+{
+  "_": "첫 인사는 production/brand/intro/objects의 채널 공용 그림 9장을 쓴다. 목소리 경로는 편 폴더 기준이다.",
+  "voice": {
+    "line1": "recording/out/elevenlabs/shots/S009.wav",
+    "line2": "recording/out/elevenlabs/shots/S010.wav"
+  },
+  "sound": {"music": "music_gEIyJXiO", "drop": "drop_3", "whoosh": "whoosh_3", "tick": "tick_3", "zoom": "zoom_4"}
+}

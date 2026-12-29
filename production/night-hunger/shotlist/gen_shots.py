@@ -2,6 +2,8 @@
 # 기준 그림 9장(S001 S003 S005 S006 S011 S017 S042 S051 S062)을 먼저 그리고, 확인 뒤 나머지 66장을 그린다.
 # 1편은 동판화, 2편은 밤빛 과슈로 그린다. 캐릭터 시트와 진라면 포장 사진을 참고하고
 # 과감한 구도를 쓴다. 종이 질감은 따로 덧씌우지 않는다.
+# 2026-12-13: 저녁상 8장의 메뉴·그릇과 S053·S058의 가방·도시락 비율을 통일한다.
+# 2026-12-13 고등어구이로 교체
 # 자동 검수에 떨어지면 두 번까지 다시 그려 앞 판을 _try1·_try2로 남긴다.
 # 마지막에 비교 화면(compare_1~4.jpg)을 만든다.
 # 실행: python3 production/night-hunger/shotlist/gen_shots.py [S001 S003 ...]
@@ -144,6 +146,42 @@ CHECK_COMMON = (
     "\n- warm amber lamplight is part of the base palette, not an accent color"
     "\n  Expect this light only when the scene calls for it. Daytime shots use daylight."
 )
+DINNER_SHOTS = {"S011", "S042", "S043", "S044", "S045", "S056", "S057", "S081"}
+BAG_SHOTS = {"S053", "S058"}
+DINNER = (
+    "Each place setting is one ordinary Korean home meal in plain warm-ivory ceramics: one deep bowl of white "
+    "steamed rice, one deep bowl of tan doenjang soup with a few tofu cubes and scallions, and exactly four side-dish "
+    "plates. Three are small shallow round plates: folded napa cabbage kimchi leaves in quiet dusty red-brown, "
+    "thick pale golden spiral slices of gyeran-mari rolled omelet, and tangled dark green seasoned spinach. The "
+    "fourth is one long, narrow rectangular ivory fish plate with square corners, holding one skin-on grilled "
+    "tail-end portion of mackerel. Its golden-browned skin retains distinct wavy dark blue-grey mackerel stripes. "
+    "Give the fish portion a broad cut end and a clear taper to the smaller tail end so it reads even from far "
+    "away. Set the fish skin-side up and show the long plate and fish silhouette clearly. One pair of flat "
+    "stainless-steel chopsticks and one stainless-steel spoon per setting. The kimchi is a muted food color, never "
+    "a bright vermilion accent. Keep all six dishes distinguishable in the specified perspective."
+)
+DINNER_LAYOUT = (
+    "From the diner's side, the rice is to the left of the soup, with the spoon and chopsticks beside the bowls. "
+    "Farther across the table are the four side-dish plates in a loose arc: kimchi, omelet, mackerel, then spinach "
+    "from the diner's left to right. Use the same six vessels and spatial relationships from every camera angle; "
+    "the rice bowl may move as the action requires."
+)
+DINNER_CHECK = (
+    "one rice bowl, one doenjang soup bowl, three small separate round plates with napa cabbage kimchi, rolled "
+    "omelet and seasoned spinach, and one long rectangular plate with a single identifiable grilled mackerel "
+    "portion (browned striped skin and tapered tail end), plus one steel spoon and one pair of metal chopsticks "
+    "per setting; kimchi is muted and does not read as a vermilion accent"
+)
+BAG = (
+    "Use the exact compact bag from S054 and S059: a wide, low, soft blue-grey canvas zip bag that rests on the "
+    "floor, with a horizontal oval zip opening and two short flat webbing loop handles. The closed oval lunchbox "
+    "has a cream base, one cream latch and a terracotta lid. It is about the size of two adult palms side by side "
+    "and fills about 80–90 percent of the bag opening along its long axis, with only a narrow fabric margin."
+)
+BAG_CHECK = (
+    "a wide, low blue-grey canvas bag with a zipper and two short loop handles, holding a closed oval cream "
+    "lunchbox with a terracotta lid and only a narrow fit margin where visible"
+)
 
 # 샷: (shots.json의 ref, pic을 옮긴 영어 장면, 영어 검수 기준).
 SHOTS = {
@@ -236,11 +274,13 @@ SHOTS = {
     ),
     # 실험과 발견 · 첫 답
     "S011": (
-        [],
+        ["S042"],
         "Subject: high overhead vignette on cream paper. Two identical meal settings sit side by side, each with the "
-        "same rice bowl and the same side-dish plates filled with equal portions. Thin shadows from a morning window "
+        "same six dishes filled with equal portions. Thin shadows from a morning window "
         "frame cross the left setting. A round shadow from an evening lamp falls across the right setting. Keep the top "
-        "of the paper empty for a year added in editing.",
+        "of the paper empty for a year added in editing. Make both small vignettes, including the window and lamp "
+        "shadows, slightly smaller and higher than in the original. Feather the shadows fully back to plain paper "
+        "by 60 percent of the frame height. The whole bottom 40 percent is uninterrupted blank cream paper.",
         "- high overhead view, straight down or slightly oblique\n"
         "- two matching meal settings with the same dishes and visibly equal portions\n"
         "- linear window-frame shadows on the left and a round lamp shadow on the right\n"
@@ -385,18 +425,19 @@ SHOTS = {
     "S042": (
         [],
         "Scene: a high overhead view of an evening dinner table in an ordinary Korean home. The woman sits "
-        "at the table, seen from above (top of her head, shoulders and forearms). In front of her: a rice "
-        "bowl, a few small side-dish plates and a pair of metal chopsticks laid diagonally. Her right hand rests "
+        "at the table, seen from above (top of her head, shoulders and forearms). Her full meal sits in front of "
+        "her, with the metal utensils laid diagonally. Her right hand rests "
         "loosely open, palm up, beside the plates; her left hand rests on the table edge. Soft warm evening home light.",
         "- high overhead view, straight down or slightly oblique, of a dinner table\n"
         "- the woman seen from above, exactly two hands visible, the right one open palm up\n"
-        "- rice bowl, small side-dish plates, diagonal metal chopsticks",
+        "- diagonal metal chopsticks and spoon",
     ),
     "S043": (
         ["S042"],
         "Scene: a low view across the dinner table from just beneath its near lip. The silverware and bowls form "
         "shallow foreground layers; at the far end the woman rests one arm comfortably along the table. Crop above "
-        "her shoulder so the face is outside the frame.",
+        "her shoulder so the face is outside the frame. Spread the dishes laterally in those layers so the rims "
+        "and a little of the food on each shallow plate can be seen from this low angle.",
         "- very low view across layered tableware\n"
         "- one relaxed arm on the far end of the table\n"
         "- face outside the frame",
@@ -405,7 +446,8 @@ SHOTS = {
         ["S042"],
         "Scene: a wide side view from beside the dark window, with the dark glass on one side and warm room light "
         "on the other. At the table's end the seated woman is small in the frame; her sleeve and resting knuckles "
-        "catch the light. Leave a dark patch of glass for a soft reflection.",
+        "catch the light. Leave a dark patch of glass for a soft reflection. The hanging lamp also lights the six "
+        "dishes clearly enough to distinguish them even at this distance.",
         "- wide side view with a dark window and warm room light\n"
         "- a seated woman with the back of her resting hand visible at the table end",
     ),
@@ -467,14 +509,20 @@ SHOTS = {
         "- terracotta lunchbox lid corner visible in the bag",
     ),
     "S053": (
-        ["S051"],
+        ["S051", "S054", "S059"],
         "Scene: a wide side view between desks in cool office daylight. The woman leans toward a monitor showing a "
         "stack of blank horizontal email rows without writing or icons. The phone lies face down. The open bag is "
-        "visible beside the desk, with just the terracotta corner of the lunchbox lid showing. Leave room for "
-        "another blank row on the display.",
+        "prominent on the floor beside the near end of her desk, between her chair and the nearest desk pedestal, "
+        "at about the same depth as her shoes and knees. Match its substantial scale beside the woman in S051: "
+        "the open rim and raised short rear handle reach close to her seated knee height; the body is wider than "
+        "it is tall. The low front lip shows the oval terracotta lunchbox lid with a narrow gap to the open zipper "
+        "around it. One short loop rests against the near side, and one arches above the far lip. Keep the entire "
+        "terracotta lid above the lower quarter. Leave room for another blank row on the display.",
         "- wide office side view\n"
         "- monitor with blank rows and no readable content\n"
-        "- upside-down phone and one visible terracotta lid corner in the bag",
+        "- upside-down phone on the desk\n"
+        "- prominent bag on the floor by the near end of the desk, with the opening and back handle near her "
+        "seated knee height, and a terracotta lid that fills most of the visible opening",
     ),
     "S054": (
         ["S051"],
@@ -498,7 +546,7 @@ SHOTS = {
         ["S042"],
         "Scene: a medium-wide diagonal view from beyond the corner of the dinner table. The woman leans in and "
         "draws the rice bowl toward her by its rim. The filled side-dish plates remain slightly out of line around "
-        "it. Only the rice bowl rim is terracotta.",
+        "it. Keep her fingertips and the entire rim above the lower subtitle strip. Only the rice bowl rim is terracotta.",
         "- medium-wide diagonal view with a forward lean and a hand drawing the rice bowl in\n"
         "- filled dishes loosely arranged\n"
         "- accent confined to rice bowl rim",
@@ -507,20 +555,22 @@ SHOTS = {
         ["S042"],
         "Scene: an extreme close-up of a single grain of rice stuck to the rim after dinner. The bowls and dishes "
         "around it are untidy and soft, with the woman's loose hand resting on the far table edge. Only the thin "
-        "rice bowl rim is terracotta.",
+        "rice bowl rim is terracotta. Let the rice bowl curve across the foreground, with the four small plates "
+        "and the soup bowl staggered across the visible tabletop behind it. Keep their silhouettes separate. "
+        "The one rice grain is a smooth translucent elongated kernel without internal divisions, small in the frame "
+        "even at this close distance.",
         "- one visible grain on the rice bowl rim in close-up\n"
         "- used dishes around it and a relaxed hand behind\n"
         "- terracotta rim only",
     ),
     "S058": (
-        ["S051"],
+        ["S054", "S059"],
         "Scene: steeply down into the space beneath the desk from beside the afternoon office window. The bag "
-        "handles cast slender shadows across a small oval lunchbox with its latch closed. The box is about the size "
-        "of two adult palms and lies flat deep in the bag, with a wide margin visible on all sides of the bag "
-        "opening. Leave part of the lid clear for the shadow to shift. Only the lid is terracotta.",
+        "handles cast slender shadows across the oval lunchbox with its latch closed. The box lies flat inside the "
+        "bag, almost filling the opening. Leave part of the lid clear for the shadow to shift. Only its lid is terracotta.",
         "- steep diagonal window-side view under the desk\n"
         "- bag handle shadows across the latched oval lid\n"
-        "- the lunchbox is small, realistic size, clearly smaller than the bag opening\n"
+        "- the two-palm-size lunchbox occupies most of the bag opening\n"
         "- lid alone is terracotta",
     ),
     "S059": (
@@ -731,9 +781,11 @@ SHOTS = {
     ),
     "S081": (
         ["S042"],
-        "Scene: straight overhead on the same dinner table with the last pale daylight slanting across the rice "
-        "bowl and metal chopsticks. The end of the woman's oatmeal sleeve enters the upper side of the frame toward "
-        "the bowl. No warm lamp is visible.",
+        "Scene: a true 90-degree top-down view of the same dinner table, with the camera perpendicular to the "
+        "tabletop. Show round bowl rims from directly above and no prominent side walls. One diagonal band of the "
+        "last pale daylight crosses the rice bowl and metal chopsticks. The woman's oatmeal sleeve and relaxed "
+        "hand enter from the top toward the bowl; any sliver of the torso is seen from directly above and mostly "
+        "cropped off. No warm lamp is visible.",
         "- direct overhead view of rice bowl and chopsticks in a slant of fading daylight\n"
         "- sleeve reaches toward the bowl",
     ),
@@ -896,6 +948,22 @@ def instructions(name):
             descriptions[0] = "the same sleep laboratory suite and anonymous volunteer (keep both consistent)"
     if lead and lead[0] == "S062":
         descriptions[0] = "the same kitchen counter and Korean pear (keep the props consistent)"
+    if name in DINNER_SHOTS and lead and lead[0] == "S042":
+        descriptions[0] = "the revised dinner in S042 (match its table, ceramic vessels and dish placement)"
+        if name == "S011":
+            descriptions[0] = "the revised dinner in S042 (match only the food, vessels and place-setting layout)"
+    if name in BAG_SHOTS:
+        descriptions = [f"the bag and lunchbox in {ref} (match their proportions and construction only)" for ref in lead]
+        if name == "S053":
+            descriptions[0] = "S051 (match the substantial scale of the bag relative to the woman and desk)"
+    if name in DINNER_SHOTS or name in BAG_SHOTS:
+        versions = (2,) if name == "S058" else (3, 2, 1)
+        backups = (path(f"{name}_v{version}") for version in versions)
+        old = next((backup for backup in backups if os.path.isfile(backup)), None)
+        if old:
+            refs.insert(0, old)
+            subject = "meal" if name in DINNER_SHOTS else "bag and lunchbox"
+            descriptions.insert(0, f"the original {name} (keep camera, pose and lighting, replace its {subject})")
     if name in CHAR_SHOTS:
         refs.append(CHARACTER_SHEET)
         descriptions.append("the character sheet of the recurring woman")
@@ -912,6 +980,27 @@ def instructions(name):
         prompt_parts.append(DAYLIGHT)
     prompt_parts.extend((FRAME_FULL if comp == "화면 가득" else FRAME_OBJ, scene))
     brief += CHECK_COMMON
+    if name in DINNER_SHOTS:
+        prompt_parts.extend((DINNER, DINNER_LAYOUT))
+        if name == "S057":
+            prompt_parts.append(
+                "Dinner is over: leave just the single rice grain on its rim, a trace of soup with a tiny tofu piece, "
+                "one folded strip of kimchi, one partly eaten slice of rolled omelet, and a few spinach stems on "
+                "their three round plates. Keep the same rectangular plate, with the mackerel half-eaten: its frame "
+                "of pale spine and fine rib bones is visible where the flesh was picked away, and a little browned "
+                "striped skin and flesh remain at the narrow tail end. Keep the rice rim as the focus, with soft but "
+                "recognizable leftovers around it."
+            )
+            brief += (
+                "\n- nearly empty rice and soup bowls, three round plates with small recognizable kimchi, omelet and "
+                "spinach remnants, and a long rectangular plate with half-eaten grilled mackerel, an exposed spine "
+                "and rib bones, and some striped skin at the tapered tail end"
+            )
+        else:
+            brief += f"\n- {DINNER_CHECK}"
+    if name in BAG_SHOTS:
+        prompt_parts.append(BAG)
+        brief += f"\n- {BAG_CHECK}"
     if name in CHAR_SHOTS:
         prompt_parts.append(PERSON)
         brief += (
